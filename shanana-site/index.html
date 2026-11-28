@@ -315,7 +315,7 @@ section.emblem{background:#12291d radial-gradient(ellipse at 25% 50%,#2f5a3e 0%,
 
 <header class="hero band" id="top" data-ch="Prologue">
   <div class="sunrise" aria-hidden="false"><span class="ring r1"></span><span class="ring r2"></span><span class="ray"></span><img class="emblem" src="logo.webp" alt="Shanana Coffee gold emblem: a Rwandan woman holding a basket of coffee beneath a rising sun"></div>
-  <p class="kicker">Part I · Nyaruguru, Rwanda</p>
+  <p class="kicker">Nyaruguru, Rwanda</p>
   <h1>Every sip tells<br>a <em class="foil">story.</em></h1>
   <p class="lead">Born in the mountains of Rwanda. Crafted with care. Shared with the world.</p>
   <div class="cta"><a class="btn" href="#partner">Request samples</a><a class="btn ghost" href="#bean">Discover the bean</a></div>
@@ -326,12 +326,12 @@ section.emblem{background:#12291d radial-gradient(ellipse at 25% 50%,#2f5a3e 0%,
     <div><dt>Altitude</dt><dd>1,800–1,900 m</dd></div>
     <div><dt>Process</dt><dd>Washed</dd></div>
   </dl>
-<a class="next" href="#bean"><span>Next chapter</span><b>Chapter I · The Red Bourbon Bean</b><i aria-hidden="true"></i></a></header>
+<a class="next" href="#bean"><span>Next</span><b>The Red Bourbon Bean</b><i aria-hidden="true"></i></a></header>
 
-<section class="bean" id="bean" data-ch="I · The bean">
+<section class="bean" id="bean" data-ch="The bean">
   <div class="bean-img"><img src="arabica.jpg" alt="A single roasted Red Bourbon Arabica bean resting on ground coffee"></div>
   <div class="bean-txt">
-    <p class="kicker">Chapter I · The Red Bourbon Bean</p>
+    <p class="kicker">The Red Bourbon Bean</p>
     <h2>Grown slowly, <em class="foil">between the clouds.</em></h2>
     <p class="bean-lead">Red Bourbon Arabica from the mountains of Nyaruguru, 1,800 metres up, where cool air and volcanic soil give every cherry time to ripen.</p>
     <p class="bean-p">Picked, washed and dried by hand by the people who grow it. Nothing is rushed.</p>
@@ -342,19 +342,19 @@ section.emblem{background:#12291d radial-gradient(ellipse at 25% 50%,#2f5a3e 0%,
     </ol>
     <p class="bean-close">Every bean carries the mountain it grew on.</p>
   </div>
-  <a class="next" href="#impact"><span>Next chapter</span><b>Chapter II · Beyond the cup</b><i aria-hidden="true"></i></a>
+  <a class="next" href="#impact"><span>Next</span><b>Beyond the cup</b><i aria-hidden="true"></i></a>
 </section>
 
-<section class="band impact wm l" id="impact" data-ch="II · Beyond the cup"><div class="in">
-  <p class="kicker">Chapter II · Beyond the cup</p>
+<section class="band impact wm l" id="impact" data-ch="Beyond the cup"><div class="in">
+  <p class="kicker">Beyond the cup</p>
   <h2>The impact behind every cup.</h2>
   <p class="lead">Shanana is building a commercially sustainable coffee business that creates opportunity on both sides of the cup. These are our commitments and intended outcomes; we will publish impact figures only once they can be verified.</p>
   <div class="grid4" id="impactGrid"></div>
 </div></section>
 
-<a class="turn" href="impact.html" data-ch="Part II →" id="turn">
+<a class="turn" href="impact.html" data-ch="Our story →" id="turn">
   <div class="turn-bg" style="background-image:url(harvest.jpg)"></div>
-  <p class="part">Turn the page · Part II</p>
+  <p class="part">Turn the page</p>
   <h2>The hands behind every cup.</h2>
   <p>Coffee is more than a beverage. It is a chain of human stories. Read ours, from the people who grow it to the future we are building.</p>
   <span class="go">Continue the story <em>→</em></span>
@@ -362,7 +362,7 @@ section.emblem{background:#12291d radial-gradient(ellipse at 25% 50%,#2f5a3e 0%,
 
 <section class="band partner wm g l" id="partner" data-ch="Partner with us"><div class="in split">
   <div>
-    <p class="kicker">The final chapter · Wholesale</p>
+    <p class="kicker">Wholesale &amp; distribution</p>
     <h2>Partner with <em class="foil">Shanana.</em></h2>
     <p class="lead">Questions, samples or wholesale pricing? Write or call, and we’ll respond directly.</p>
     <ul class="who"><li>Specialty coffee shops</li><li>Independent cafés</li><li>Specialty grocery</li><li>Restaurants &amp; hotels</li><li>Regional distributors</li><li>Commercial buyers</li></ul>
@@ -466,7 +466,7 @@ document.getElementById('copy').addEventListener('click',async e=>{
 {
 const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const chs=[...document.querySelectorAll('[data-ch]')];
-const rail=document.createElement('ul');rail.className='rail';rail.setAttribute('aria-label','Chapters');
+const rail=document.createElement('ul');rail.className='rail';rail.setAttribute('aria-label','Sections');
 rail.innerHTML=chs.map(c=>'<li><a href="#'+c.id+'"><span></span><b></b></a></li>').join('');
 rail.querySelectorAll('span').forEach((s,i)=>s.textContent=chs[i].dataset.ch);
 document.body.appendChild(rail);
