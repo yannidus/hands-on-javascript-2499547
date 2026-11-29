@@ -75,25 +75,25 @@
     });
     if (!valid) {
       status.className = 'form__status err';
-      status.textContent = 'Please share your name, telephone and a valid email.';
+      status.textContent = 'Veuillez indiquer votre nom, votre téléphone et un courriel valide.';
       return;
     }
 
     const name = form.elements.name.value.trim().split(' ')[0];
     if (!FORM_ENDPOINT) {
       status.className = 'form__status ok';
-      status.textContent = `Thank you, ${name}. Online requests aren't connected yet, so please telephone or email us directly.`;
+      status.textContent = `Merci, ${name}. Les demandes en ligne ne sont pas encore activées. Veuillez nous téléphoner ou nous écrire directement.`;
       return;
     }
     try {
       const res = await fetch(FORM_ENDPOINT, { method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' } });
       if (!res.ok) throw new Error(res.statusText);
       status.className = 'form__status ok';
-      status.textContent = `Thank you, ${name}. We will be in touch within one business day.`;
+      status.textContent = `Merci, ${name}. Nous vous répondrons en moins d’un jour ouvrable.`;
       form.reset();
     } catch {
       status.className = 'form__status err';
-      status.textContent = 'Something went wrong sending your request. Please telephone or email us.';
+      status.textContent = 'Une erreur est survenue lors de l’envoi. Veuillez nous téléphoner ou nous écrire.';
     }
   });
 
