@@ -304,6 +304,12 @@ section.emblem{background:#12291d radial-gradient(ellipse at 25% 50%,#2f5a3e 0%,
 .sunrise .ray{animation:glow 6s ease-in-out infinite alternate}
 @keyframes glow{from{opacity:.75}to{opacity:1}}
 @media(prefers-reduced-motion:reduce){.sunrise,.sunrise .ray{animation:none}}
+
+/* impact cards: upright rounded panels, matching the story page */
+.grid4{position:relative;z-index:1}
+.card{border-radius:16px!important;padding:34px 24px 30px!important;text-align:left;background:#1f4430!important;box-shadow:0 12px 28px #1b332426}
+.card::before{content:"";display:block;width:16px;height:9px;margin:0 0 16px;border-radius:0 100% 0 100%;transform:rotate(-20deg);background:linear-gradient(135deg,#e8cd7e,#b78a2f)}
+.card h3{font-size:26px}
 </style>
 </head>
 <body>
