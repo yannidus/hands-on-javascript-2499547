@@ -200,13 +200,44 @@ nav a.home:hover{color:#f4e0a0}
 .foot-home{display:inline-flex;margin-top:18px;padding:10px 22px;border:1px solid var(--g2);color:var(--g2);text-decoration:none;font-size:12px;letter-spacing:.24em;text-transform:uppercase}
 .foot-home:hover{background:var(--g2);color:var(--y)}
 @media(max-width:420px){nav a.back{display:none}}
+
+/* ---- one menu on every page: fixed, with a Menu button on phones ---- */
+nav.site{position:fixed;top:0;left:0;right:0;z-index:30;padding-top:calc(env(safe-area-inset-top,0px) + 18px);transition:background .35s,padding .35s,box-shadow .35s}
+nav.site .in{padding-bottom:14px;flex-wrap:nowrap}
+nav.site.solid{background:#12291df2;padding-top:calc(env(safe-area-inset-top,0px) + 10px);box-shadow:0 6px 20px #0003}
+nav.site.solid .in{border-bottom-color:transparent;padding-bottom:10px}
+nav.site .menu{display:flex;align-items:center;gap:clamp(18px,3vw,40px);list-style:none;margin:0;padding:0}
+nav.site .menu a{position:relative;display:inline-block;padding:6px 0;color:#e6ddc6;text-decoration:none;font:400 12px Jost,sans-serif;letter-spacing:.26em;text-transform:uppercase;transition:color .25s}
+nav.site .menu a:hover{color:#f4e0a0}
+nav.site .menu a[aria-current]{color:#f4e0a0}
+nav.site .menu a[aria-current]::after{content:"";position:absolute;left:0;right:.26em;bottom:0;height:1px;background:#dcb94f}
+.menu-btn{display:none;align-items:center;gap:10px;min-height:40px;padding:0 4px;background:none;border:0;color:#f4e0a0;font:400 12px Jost,sans-serif;letter-spacing:.26em;text-transform:uppercase;cursor:pointer}
+.menu-btn i{display:grid;gap:4px;width:18px}
+.menu-btn i::before,.menu-btn i::after{content:"";height:1px;background:currentColor;transition:transform .3s}
+nav.site.open .menu-btn i::before{transform:translateY(2.5px) rotate(45deg)}
+nav.site.open .menu-btn i::after{transform:translateY(-2.5px) rotate(-45deg)}
+@media(max-width:760px){
+  .menu-btn{display:inline-flex}
+  nav.site .menu{display:none!important;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:#12291df7;padding:8px max(6vw,16px) 18px;box-shadow:0 14px 24px #0004}
+  nav.site.open .menu{display:flex!important}
+  nav.site .menu li{display:block!important;border-bottom:1px solid #dcb94f2e}
+  nav.site .menu a{display:block;padding:16px 0;font-size:14px}
+  nav.site .menu a[aria-current]::after{display:none}
+  nav.site.open{background:#12291df7}
+}
 </style>
 </head>
 <body>
 
-<nav><div class="in">
+<nav class="site" aria-label="Main"><div class="in">
   <a class="brand foil" href="./">Shanana</a>
-  <span class="navr"><a class="home" href="./">Home</a><a class="back" href="./#bean">The coffee</a></span>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><i aria-hidden="true"></i>Menu</button>
+  <ul class="menu" id="menu">
+    <li><a href="./">Home</a></li>
+    <li><a href="./#bean">The bean</a></li>
+    <li><a href="impact.html" aria-current="page">Our story</a></li>
+    <li><a href="./#partner">Wholesale</a></li>
+  </ul>
 </div></nav>
 
 <header class="band hero" id="top" data-ch="Our story"><div class="in">
@@ -382,6 +413,22 @@ const upd=()=>{const h=document.documentElement.scrollHeight-innerHeight;const k
 addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd();
 }
 </script>
+<script>
+{
+const nav=document.querySelector('nav.site'),btn=nav.querySelector('.menu-btn');
+const solid=()=>nav.classList.toggle('solid',scrollY>40);addEventListener('scroll',solid,{passive:true});solid();
+btn.addEventListener('click',()=>{const o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o)});
+nav.querySelectorAll('.menu a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');btn.setAttribute('aria-expanded','false')}));
+addEventListener('keydown',e=>{if(e.key==='Escape'){nav.classList.remove('open');btn.setAttribute('aria-expanded','false')}});
+const items=[...nav.querySelectorAll('.menu a[data-sec]')];
+if(items.length){
+  const secs=items.map(a=>document.getElementById(a.dataset.sec)).filter(Boolean);
+  const mark=()=>{let cur=items[0];const y=innerHeight*.4;secs.forEach(s=>{if(s.getBoundingClientRect().top<y){cur=items.find(a=>a.dataset.sec===s.id)}});items.forEach(a=>a===cur?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))};
+  addEventListener('scroll',mark,{passive:true});mark();
+}
+}
+</script>
+
 
 
 </body>
