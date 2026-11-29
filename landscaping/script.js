@@ -1,4 +1,4 @@
-// Greenline Landscaping — site interactions (no dependencies)
+// MTLawntransformation — site interactions (no dependencies)
 
 const nav = document.querySelector('.nav');
 const toggle = document.querySelector('.nav__toggle');

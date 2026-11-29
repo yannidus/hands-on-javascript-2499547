@@ -303,3 +303,10 @@ p { margin: 0 0 1rem; color: var(--muted); }
   .gallery__item--tall { grid-row: span 1; }
   .gallery__item--wide { grid-column: span 1; }
 }
+
+/* ---------- Brand name ---------- */
+.brand__accent { color: var(--accent); }
+@media (max-width: 420px) {
+  .brand { font-size: 1.12rem; gap: .5rem; }
+  .brand__mark { width: 30px; height: 30px; }
+}
