@@ -1,0 +1,11 @@
+# Greenline Landscaping website
+
+A static, dependency-free landscaping site (HTML + CSS + vanilla JS).
+
+Open `index.html` in a browser, or serve the folder: `npx serve landscaping`.
+
+## Customize
+- **Business name / phone / email / hours:** search `Greenline`, `(555) 555-0123` and `hello@greenline.example` in `index.html`.
+- **Photos:** replace files in `images/` (`lawn-stripes.jpg` is the hero and "after" image, `brush-cutter.jpg` is the "before" and about image).
+- **Colors:** edit the CSS variables at the top of `styles.css` (`--accent` is the orange).
+- **Quote form:** it validates and shows a confirmation, but doesn't send anywhere yet. Hook it up to a form backend at the `TODO` in `script.js`.
