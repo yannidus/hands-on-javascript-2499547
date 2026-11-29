@@ -310,13 +310,18 @@ section.emblem{background:#12291d radial-gradient(ellipse at 25% 50%,#2f5a3e 0%,
 .card{border-radius:16px!important;padding:34px 24px 30px!important;text-align:left;background:#1f4430!important;box-shadow:0 12px 28px #1b332426}
 .card::before{content:"";display:block;width:16px;height:9px;margin:0 0 16px;border-radius:0 100% 0 100%;transform:rotate(-20deg);background:linear-gradient(135deg,#e8cd7e,#b78a2f)}
 .card h3{font-size:26px}
+
+nav ul{align-items:center}
+nav ul a.home{display:inline-flex;align-items:center;min-height:36px;padding:0 18px;border:1px solid #dcb94f;color:#f4e0a0}
+nav ul a.home:hover{background:#dcb94f;color:#12291d}
+@media(max-width:760px){nav ul{display:flex!important;gap:0}nav ul li:not(:first-child){display:none}}
 </style>
 </head>
 <body>
 
 <nav><div class="in">
   <a class="brand foil" href="#top">Shanana</a>
-  <ul><li><a href="#bean">The bean</a></li><li><a href="impact.html">Our story</a></li><li><a href="#partner">Wholesale</a></li></ul>
+  <ul><li><a class="home" href="#top" aria-current="page">Home</a></li><li><a href="#bean">The bean</a></li><li><a href="impact.html">Our story</a></li><li><a href="#partner">Wholesale</a></li></ul>
 </div></nav>
 
 <header class="hero band" id="top" data-ch="Prologue">
