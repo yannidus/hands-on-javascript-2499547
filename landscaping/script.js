@@ -115,3 +115,10 @@ document.querySelectorAll('.gallery__item').forEach((item) =>
 );
 lightbox.addEventListener('click', (e) => { if (e.target !== lightboxImg) closeLightbox(); });
 document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !lightbox.hidden) closeLightbox(); });
+
+// Respect reduced-motion: pause the background video
+const aboutVideo = document.querySelector('.about__photo video');
+if (aboutVideo && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  aboutVideo.removeAttribute('autoplay');
+  aboutVideo.pause();
+}
