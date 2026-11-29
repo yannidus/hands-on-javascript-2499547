@@ -30,7 +30,7 @@ document.querySelectorAll('.compare').forEach((el) => {
 
 // Reveal sections and count up stats as they scroll into view
 const revealTargets = document.querySelectorAll(
-  '.section__head, .service, .split__text, .compare, .about__photo, .steps li, .contact__info, .form'
+  '.section__head, .service, .gallery__item, .split__text, .compare, .about__photo, .steps li, .contact__info, .form'
 );
 revealTargets.forEach((el) => el.classList.add('reveal'));
 
@@ -93,3 +93,25 @@ form.addEventListener('submit', (e) => {
 });
 
 document.getElementById('year').textContent = new Date().getFullYear();
+
+// Gallery lightbox
+const lightbox = document.querySelector('.lightbox');
+const lightboxImg = lightbox.querySelector('img');
+let lastFocused = null;
+const closeLightbox = () => {
+  lightbox.hidden = true;
+  document.body.style.overflow = '';
+  lastFocused?.focus();
+};
+document.querySelectorAll('.gallery__item').forEach((item) =>
+  item.addEventListener('click', () => {
+    lastFocused = item;
+    lightboxImg.src = item.dataset.full;
+    lightboxImg.alt = item.querySelector('img').alt;
+    lightbox.hidden = false;
+    document.body.style.overflow = 'hidden';
+    lightbox.querySelector('.lightbox__close').focus();
+  })
+);
+lightbox.addEventListener('click', (e) => { if (e.target !== lightboxImg) closeLightbox(); });
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !lightbox.hidden) closeLightbox(); });
