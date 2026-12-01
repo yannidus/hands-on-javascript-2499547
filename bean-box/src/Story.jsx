@@ -111,6 +111,13 @@ export default function Story() {
                 aria-labelledby={`chapter-${c.n}-title`}
                 className={`${light ? 'tone-light bean-bg lux' : 'tone-dark bean-bg lux'} relative overflow-hidden py-24 md:py-32`}
               >
+                {/* Oversized numeral behind the chapter */}
+                <span
+                  aria-hidden="true"
+                  className={`pointer-events-none absolute -top-6 select-none font-display text-[clamp(12rem,30vw,26rem)] font-extralight leading-none text-accent/[0.07] ${i % 2 ? 'left-[-2vw]' : 'right-[-2vw]'}`}
+                >
+                  {c.n}
+                </span>
                 <div className="container-site relative grid items-center gap-14 lg:grid-cols-[1fr_1.05fr] lg:gap-20">
                   <div className={`reveal relative ${i % 2 ? 'lg:order-2' : ''}`}>
                     <div aria-hidden="true" className={`absolute -inset-3 border border-accent/50 md:-inset-4 ${i % 2 ? 'translate-x-3 translate-y-3 md:translate-x-5 md:translate-y-5' : '-translate-x-3 translate-y-3 md:-translate-x-5 md:translate-y-5'}`} />
@@ -127,10 +134,17 @@ export default function Story() {
                         imgClassName={c.image.contain ? 'h-full w-full object-contain p-8' : 'h-full w-full object-cover'}
                       />
                     </div>
+                    <span className={`absolute -bottom-6 ${i % 2 ? '-left-2' : '-right-2'} grid h-20 w-20 place-items-center rounded-full border border-accent/60 bg-bg font-display text-2xl font-light text-accent shadow-lg md:h-24 md:w-24 md:text-3xl`} aria-hidden="true">
+                      {c.n}
+                    </span>
                   </div>
 
                   <div className="reveal" style={{ '--reveal-delay': '120ms' }}>
-                    <h2 id={`chapter-${c.n}-title`} className="text-balance font-display text-[clamp(1.9rem,3.6vw,3rem)] font-bold uppercase leading-[1.05] text-head">
+                    <p className="flex items-center gap-4 text-xs font-semibold uppercase tracking-eyebrow text-accent">
+                      <span aria-hidden="true" className="h-px w-10 bg-accent" />
+                      {c.n}
+                    </p>
+                    <h2 id={`chapter-${c.n}-title`} className="mt-5 text-balance font-display text-[clamp(1.9rem,3.6vw,3rem)] font-bold uppercase leading-[1.05] text-head">
                       {c.title}
                     </h2>
                     <div className="my-8 h-px w-24 bg-accent" />
