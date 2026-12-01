@@ -271,6 +271,7 @@ export const STORY = [
       'Since then, more than 76,000 women have enrolled in the programme. In the first months of training, the value of their crops rose by more than 40%. That means children in school, access to healthcare, growing businesses and jobs for other women.',
     ],
     quote: 'A coffee bean is small, but the opportunities it creates are not.',
+    stats: [['2013', 'Programme founded'], ['76,000+', 'Women enrolled'], ['40%+', 'Rise in crop value']],
     image: { src: '/img/rwanda-farm', alt: 'Red and green coffee cherries ripening on a hillside farm', position: 'center 62%' },
   },
   {
@@ -283,11 +284,13 @@ export const STORY = [
       'These are not simply coffee producers. They are women building businesses, strengthening communities and creating a legacy for generations to come.',
     ],
     quote: 'Their coffee comes together in Question Everything, the blend served in every Bean Box cup.',
+    stats: [['223', 'Women of Nyampinga'], ['157', 'Women of TUK'], ['2×', 'Yield per tree in three years']],
     image: { src: '/img/cherries', alt: 'Coffee cherries ripening on the branch' },
   },
   {
     n: '05',
     title: 'Where tradition meets the future',
+    stats: [['~90 s', 'From order to fresh cup']],
     text: [
       'For generations, coffee has brought people together. We believe that tradition deserves an equally exciting future.',
       'That is why we created The Bean Box. Through robotics and technology, our machines grind, brew and serve a freshly prepared cup in approximately 90 seconds. Whether you are rushing to catch a flight, heading to work or simply taking a moment for yourself, exceptional coffee should always be within reach.',
@@ -298,6 +301,7 @@ export const STORY = [
   {
     n: '06',
     title: 'Every cup gives back',
+    stats: [['5%', 'Of every cup goes back to women growers']],
     text: [
       'The people who make great coffee possible should share in the opportunities it creates. That is why 5% of the sale price of every Bean Box cup goes back to women coffee growers in Rwanda.',
       'For us, this is a commitment to recognising their work, supporting their livelihoods and making sure the value of their effort reaches the communities behind our coffee.',
