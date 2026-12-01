@@ -99,19 +99,6 @@ export default function Story() {
             </a>
           </div>
 
-          {/* Chapter index */}
-          <nav aria-label="Chapters" className="relative border-t border-accent/25 bg-bg/70 backdrop-blur">
-            <ol className="container-site no-scrollbar flex gap-1 overflow-x-auto py-3 lg:grid lg:grid-cols-7 lg:overflow-visible" tabIndex={0}>
-              {STORY.map((c) => (
-                <li key={c.n} className="shrink-0 lg:shrink">
-                  <a href={`#chapter-${c.n}`} className="flex min-h-11 items-center gap-2 rounded-full px-3 text-xs font-medium uppercase tracking-[0.12em] text-fg/80 hover:bg-accent/10 hover:text-accent lg:flex-col lg:items-start lg:gap-1 lg:rounded-xl lg:py-2">
-                    <span className="font-display text-sm font-semibold text-accent">{c.n}</span>
-                    <span className="whitespace-nowrap lg:whitespace-normal lg:leading-snug">{c.title}</span>
-                  </a>
-                </li>
-              ))}
-            </ol>
-          </nav>
         </section>
 
         {STORY.map((c, i) => {
