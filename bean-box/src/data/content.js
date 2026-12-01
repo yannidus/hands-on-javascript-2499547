@@ -247,41 +247,70 @@ export const PROGRAMS = [
 export const STORY = [
   {
     n: '01',
-    title: 'Land of a thousand hills',
+    title: 'A story rooted in Rwanda',
     text: [
-      'Our story begins in the hills of Rwanda, where coffee is more than a crop. It is a livelihood, a source of pride, and a pathway to economic independence.',
-      'Behind our coffee are extraordinary women whose knowledge, dedication and entrepreneurial spirit bring exceptional Rwandan coffee to life.',
+      'Known as the land of a thousand hills, Rwanda has a remarkable relationship with coffee. Across its rolling landscapes, generations of farmers have tended coffee trees and the cherries that become some of the world\'s most cherished coffee.',
+      'In places like Rukara, Kayonza, and Rusenge, Nyaruguru, this journey begins at around 1,750 metres above sea level. A small, ruby-red cherry ripens beneath the African sun. It is carefully harvested, depulped, fermented and washed, then patiently dried and sorted. What remains is a green bean carrying the character of the land and the care of the hands that nurtured it.',
     ],
-    image: { src: '/img/highlands', alt: 'Misty green hills at sunrise', position: 'center 35%' },
+    image: { src: '/img/highlands', alt: 'Green hills of Rwanda in the morning mist', position: 'center 35%' },
   },
   {
     n: '02',
-    title: 'A cherry',
+    title: 'The women behind every bean',
     text: [
-      'It begins as a single cherry. Then the cherry begins its transformation: gently depulped, fermented and fully washed, it reveals the precious bean within.',
-      'Patiently dried and carefully sorted, each bean preserves the distinctive character of its origin.',
-      'Slowly transformed through a carefully controlled medium roast, each bean reveals its natural sweetness, rich aromas and beautifully balanced flavors.',
-      'Finally, carefully packaged to preserve its freshness and character, it is ready to begin its journey beyond the hills of Rwanda: from a single cherry to an exceptional premium coffee.',
-    ],
-    image: { src: '/img/cherries', alt: 'Coffee cherries ripening on the branch' },
-  },
-  {
-    n: '03',
-    title: 'Handpicked by women',
-    text: [
-      "As the morning sun rises over Rwanda's lush green hills, hands move gently through the branches of coffee trees, selecting the ruby-red cherries that have ripened beneath the African sun.",
-      "These are the hands of remarkable women who are at the very heart of Rwanda's coffee heritage.",
-      'With patience, care and a deep connection to the land, they bring their knowledge, dedication and passion to every harvest.',
-      'They are more than coffee farmers. They are entrepreneurs, community leaders and custodians of a rich coffee heritage. Through their craft, they are building a future of opportunity and economic independence for themselves and their families.',
-      'Their story is woven into every bean, and their dedication is reflected in every cup.',
-      'Our mission is not simply to introduce exceptional Rwandan coffee to the world, but to introduce the world to the exceptional women who make it possible.',
+      'As the morning light spreads across the hills, women move through the coffee farms, selecting only the cherries that are ready. For them, coffee is a livelihood, a source of dignity and a pathway to independence.',
+      'They are farmers, entrepreneurs, mothers and community leaders, custodians of a heritage passed down through generations.',
     ],
     image: { src: '/img/story-women-picking', alt: 'A hand picking ripe red coffee cherries from the branch', position: '40% 55%' },
   },
   {
+    n: '03',
+    title: 'From growing coffee to growing possibilities',
+    text: [
+      'In 2013, Sustainable Growers Rwanda began empowering women coffee farmers through training in agriculture, coffee processing and business development. The idea was simple: give women the knowledge, resources and opportunities to become successful entrepreneurs.',
+      'Since then, more than 76,000 women have enrolled in the programme. In the first months of training, the value of their crops rose by more than 40%. That means children in school, access to healthcare, growing businesses and jobs for other women.',
+    ],
+    quote: 'A coffee bean is small, but the opportunities it creates are not.',
+    image: { src: '/img/rwanda-farm', alt: 'Red and green coffee cherries ripening on a hillside farm', position: 'center 62%' },
+  },
+  {
     n: '04',
-    title: 'The Bean Box',
-    text: 'Where innovation meets tradition, crafting the perfect cup in just 90 seconds.',
+    title: 'Two cooperatives. Hundreds of women. One shared ambition.',
+    text: [
+      'Two of the first cooperatives in the programme were Nyampinga and TUK.',
+      'In Rusenge, Nyaruguru, 223 women came together under the name Nyampinga, meaning \u201cBeautiful Women\u201d. Through determination and collective effort, they more than doubled their yield per tree in three years and established their own washing station.',
+      'In Rukara, Kayonza, the 157 women of the TUK cooperative showed the power of strong leadership. Their work in cooperative governance has helped guide others, and their former president now advises other cooperatives.',
+      'These are not simply coffee producers. They are women building businesses, strengthening communities and creating a legacy for generations to come.',
+    ],
+    quote: 'Their coffee comes together in Question Everything, the blend served in every Bean Box cup.',
+    image: { src: '/img/cherries', alt: 'Coffee cherries ripening on the branch' },
+  },
+  {
+    n: '05',
+    title: 'Where tradition meets the future',
+    text: [
+      'For generations, coffee has brought people together. We believe that tradition deserves an equally exciting future.',
+      'That is why we created The Bean Box. Through robotics and technology, our machines grind, brew and serve a freshly prepared cup in approximately 90 seconds. Whether you are rushing to catch a flight, heading to work or simply taking a moment for yourself, exceptional coffee should always be within reach.',
+      'Our technology may be futuristic, but the heart of every cup remains deeply human. Behind every serving is a farmer who nurtured a coffee tree, a woman who harvested its cherries, a cooperative that created opportunity and a community whose story deserves to travel.',
+    ],
     image: { src: '/img/bean-kiosk-render', alt: 'The Bean Box coffee kiosk', contain: true },
+  },
+  {
+    n: '06',
+    title: 'Every cup gives back',
+    text: [
+      'The people who make great coffee possible should share in the opportunities it creates. That is why 5% of the sale price of every Bean Box cup goes back to women coffee growers in Rwanda.',
+      'For us, this is a commitment to recognising their work, supporting their livelihoods and making sure the value of their effort reaches the communities behind our coffee.',
+    ],
+    image: { src: '/img/bean-cup-espresso', alt: 'A Bean Box cup under an espresso spout' },
+  },
+  {
+    n: '07',
+    title: 'A story worth sharing',
+    text: [
+      'Every Bean Box machine carries a QR code. With a simple scan, you can travel beyond the machine and into the hills of Rwanda, discover the cooperatives behind every harvest and learn about the women who grow our coffee.',
+    ],
+    quote: 'Scan. Discover. Connect.',
+    image: { src: '/img/bean-cup-autumn', alt: 'A Bean Box takeaway cup on a wooden table', position: 'center 55%' },
   },
 ];

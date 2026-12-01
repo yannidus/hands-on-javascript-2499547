@@ -4,6 +4,7 @@ import Eyebrow from './components/Eyebrow.jsx';
 import Button from './components/Button.jsx';
 import Img from './components/Img.jsx';
 import BeanWatermark from './components/BeanWatermark.jsx';
+import { LogoArt } from './components/Logo.jsx';
 import { STORY } from './data/content.js';
 import useReveal from './useReveal.js';
 import url from './url.js';
@@ -19,14 +20,25 @@ export default function Story() {
           <BeanWatermark className="-right-24 top-24 hidden w-[24rem] lg:block" />
           <div className="container-site relative pb-20 text-center md:pb-28" style={{ paddingTop: 'calc(env(safe-area-inset-top) + 9rem)' }}>
             <Eyebrow className="justify-center">Our story</Eyebrow>
-            <h1 id="story-title" className="display mx-auto mt-6 max-w-4xl text-[clamp(2.7rem,7vw,5.75rem)]">
-              Every cup begins <span className="emph block">with a story.</span>
+            <h1 id="story-title" className="display mx-auto mt-6 max-w-4xl text-[clamp(2.5rem,6.4vw,5.25rem)]">
+              Great coffee begins <span className="emph block">with great people.</span>
             </h1>
             <div className="gold-line mx-auto mt-10 max-w-md" />
-            <ol className="mx-auto mt-10 flex max-w-3xl flex-wrap justify-center gap-x-8 gap-y-3 text-sm font-medium uppercase tracking-[0.16em] text-fg/80" aria-label="Chapters">
+            <div className="mx-auto mt-10 max-w-2xl space-y-5 text-lg leading-relaxed text-fg/90 md:text-xl">
+              <p>
+                Every great cup of coffee has a beginning. Ours begins in the green hills of Rwanda, where the morning sun
+                touches the mountains, where coffee trees flourish, and where women are cultivating something far greater
+                than coffee.
+              </p>
+              <p className="font-display text-2xl font-medium text-accent md:text-3xl">
+                They are cultivating opportunity. Independence. A future.
+              </p>
+              <p>This is their story, and it is the story behind every Bean Box cup.</p>
+            </div>
+            <ol className="mx-auto mt-14 grid max-w-5xl gap-x-8 gap-y-1 text-left text-sm font-medium uppercase tracking-[0.12em] text-fg/80 sm:grid-cols-2 lg:grid-cols-3" aria-label="Chapters">
               {STORY.map((c) => (
                 <li key={c.n}>
-                  <a href={`#chapter-${c.n}`} className="inline-flex min-h-11 items-center gap-2 hover:text-accent">
+                  <a href={`#chapter-${c.n}`} className="flex min-h-11 items-center gap-3 border-b border-accent/20 py-2 hover:text-accent">
                     <span className="text-accent">{c.n}</span> {c.title}
                   </a>
                 </li>
@@ -63,7 +75,7 @@ export default function Story() {
                   <p aria-hidden="true" className="font-display text-[clamp(4rem,9vw,7.5rem)] font-extralight leading-none text-accent">
                     {c.n}
                   </p>
-                  <h2 id={`chapter-${c.n}-title`} className="mt-4 font-display text-[clamp(2rem,4vw,3.25rem)] font-bold uppercase leading-tight text-head">
+                  <h2 id={`chapter-${c.n}-title`} className="mt-4 text-balance font-display text-[clamp(1.75rem,3.4vw,2.75rem)] font-bold uppercase leading-tight text-head">
                     <span className="sr-only">Chapter {c.n}: </span>
                     {c.title}
                   </h2>
@@ -73,40 +85,44 @@ export default function Story() {
                       <p key={t}>{t}</p>
                     ))}
                   </div>
+                  {c.quote && (
+                    <p className="mt-8 max-w-lg border-l-2 border-accent pl-5 font-display text-2xl font-medium leading-snug text-accent">
+                      {c.quote}
+                    </p>
+                  )}
                 </div>
               </div>
             </section>
           );
         })}
 
-        {/* Mission */}
-        <section aria-labelledby="mission-title" className="tone-dark bean-bg lux relative overflow-hidden border-b border-accent/20 py-24 md:py-32">
+        {/* Closing */}
+        <section aria-labelledby="legacy-title" className="tone-dark bean-bg lux relative overflow-hidden border-b border-accent/20 py-24 md:py-32">
           <BeanWatermark className="-left-24 top-16 hidden w-[22rem] lg:block" />
           <div className="container-site relative">
             <div className="reveal mx-auto max-w-3xl text-center">
-              <Eyebrow className="justify-center">Our mission</Eyebrow>
-              <h2 id="mission-title" className="display mt-6 text-[clamp(2.3rem,5vw,4rem)]">
-                We are here to share <span className="emph block">more than coffee.</span>
+              <h2 id="legacy-title" className="display text-[clamp(2.3rem,5vw,4rem)]">
+                More than coffee. <span className="emph block">A legacy in every cup.</span>
               </h2>
               <div className="gold-line mx-auto my-10 max-w-sm" />
             </div>
             <div className="reveal mx-auto max-w-2xl space-y-6 text-center text-lg leading-relaxed text-fg/85 md:text-xl" style={{ '--reveal-delay': '120ms' }}>
               <p>
-                Our mission is not simply to bring exceptional Rwandan coffee to the world, but to introduce the world to the
-                exceptional people behind it.
+                Our ambition reaches beyond serving great coffee. We want to celebrate Rwanda&rsquo;s coffee heritage,
+                recognise the people behind it and use innovation to bring their stories to the world. Technology should
+                create opportunities, progress should include people, and success should be shared.
               </p>
               <p>
-                We celebrate their craftsmanship, honor their heritage, amplify their stories, and recognize the value of
-                their work.
-              </p>
-              <p>
-                From the hills of Rwanda to your cup, every bean carries a story worth telling, a community worth
-                celebrating, and a legacy worth preserving.
+                From the hills of Rwanda to coffee lovers around the world, every bean carries a story, and every cup is a
+                connection.
               </p>
             </div>
-            <p className="reveal mx-auto mt-14 max-w-3xl text-center font-display text-[clamp(1.6rem,3.2vw,2.5rem)] font-semibold leading-tight text-accent">
-              Because great coffee begins with great people.
-            </p>
+            <div className="reveal mx-auto mt-16 max-w-xl text-center">
+              <LogoArt variant="full" className="mx-auto w-[170px] text-head" />
+              <p className="mt-6 font-display text-lg font-medium uppercase tracking-[0.14em] text-accent md:text-xl">
+                Rooted in Rwanda. Powered by innovation. Inspired by people.
+              </p>
+            </div>
           </div>
         </section>
 
