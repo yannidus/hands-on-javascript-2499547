@@ -15,10 +15,11 @@ export class Orchestrator {
     this.relationshipNurtureAgent = new RelationshipNurtureAgent();
   }
 
-  async run(rawIntake, { responseUpdates } = {}) {
+  async run(rawIntake, { responseUpdates, onStage } = {}) {
     const stages = [];
     const log = (result) => {
       stages.push(result);
+      if (onStage) onStage(result);
       return result.output;
     };
 

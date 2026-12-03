@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Growth Reports</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar" id="topbar" hidden>
+    <a href="#/" class="brand">Growth Reports</a>
+    <nav>
+      <a href="#/">Reports</a>
+      <a href="#/new" data-role="admin member">New report</a>
+      <a href="#/team" data-role="admin">Team</a>
+      <a href="#/account">Account</a>
+    </nav>
+    <div class="who"><span id="who"></span> <button class="link" id="logout">Sign out</button></div>
+  </header>
+  <div class="banner" id="demo-banner" hidden>
+    Demo mode: no Anthropic API key is set, so reports contain sample output.
+  </div>
+  <main id="view"></main>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

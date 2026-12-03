@@ -5,11 +5,14 @@
   "type": "module",
   "main": "src/index.js",
   "scripts": {
-    "start": "node src/index.js"
+    "start": "node src/web/server.js",
+    "report": "node src/index.js",
+    "dev": "node --watch src/web/server.js"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.32.1",
-    "dotenv": "^16.4.5"
+    "dotenv": "^16.4.5",
+    "express": "^4.22.3"
   },
   "license": "MIT"
 }

@@ -15,7 +15,10 @@ export class BaseAgent {
   async run(input) {
     const startedAt = Date.now();
     const userPrompt = this.buildPrompt(input);
-    const output = await callClaudeJSON(this.systemPrompt, userPrompt);
+    const output = await callClaudeJSON(this.systemPrompt, userPrompt, {
+      agent: this.name,
+      input,
+    });
     const durationMs = Date.now() - startedAt;
 
     return {
