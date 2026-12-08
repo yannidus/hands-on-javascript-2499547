@@ -610,6 +610,22 @@ p {
 }
 
 
+/* How to apply */
+.apply-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 16px 28px;
+  margin-top: 40px;
+}
+
+.partner-link {
+  text-align: center;
+  font: 600 0.98rem var(--font-head);
+  color: var(--sage);
+}
+
 /* Team */
 .team {
   display: grid;
