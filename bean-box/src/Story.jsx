@@ -29,7 +29,7 @@ function ReadingProgress() {
   }, []);
   return (
     <div aria-hidden="true" className="pointer-events-none fixed inset-x-0 top-0 z-[70] h-[3px]">
-      <div className="h-full origin-left bg-gradient-to-r from-gold via-[#F5DC98] to-gold" style={{ transform: `scaleX(${p})` }} />
+      <div className="h-full origin-left bg-gradient-to-r from-gold via-[#E6D3A3] to-gold" style={{ transform: `scaleX(${p})` }} />
     </div>
   );
 }
@@ -75,7 +75,7 @@ export default function Story() {
         {/* Hero: full screen over the hills */}
         <section aria-labelledby="story-title" className="tone-dark relative isolate flex min-h-[100svh] flex-col overflow-hidden">
           <Img src="/img/highlands" alt="" priority sizes="100vw" width={1024} height={1820} position="center 35%" className="absolute inset-0 -z-20 h-full w-full" />
-          <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[linear-gradient(180deg,rgb(2_33_17/0.72)_0%,rgb(2_33_17/0.55)_40%,rgb(2_33_17/0.92)_78%,#022111_100%)]" />
+          <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[linear-gradient(180deg,rgb(18_33_28/0.72)_0%,rgb(18_33_28/0.55)_40%,rgb(18_33_28/0.92)_78%,#12211C_100%)]" />
           <div className="container-site relative flex flex-1 flex-col justify-center pb-16 text-center" style={{ paddingTop: 'calc(env(safe-area-inset-top) + 8rem)' }}>
             <Eyebrow className="reveal justify-center">Our story</Eyebrow>
             <h1 id="story-title" className="display reveal mx-auto mt-6 max-w-5xl text-[clamp(2.6rem,7vw,6rem)]">
@@ -130,7 +130,7 @@ export default function Story() {
                         sizes="(min-width: 1024px) 45vw, 100vw"
                         width={1440}
                         height={1800}
-                        className={`aspect-[4/5] ${c.image.contain ? 'bg-[radial-gradient(circle_at_50%_40%,#0b3a22,#022111)]' : ''}`}
+                        className={`aspect-[4/5] ${c.image.contain ? 'bg-[radial-gradient(circle_at_50%_40%,#2a4a3d,#12211C)]' : ''}`}
                         imgClassName={c.image.contain ? 'h-full w-full object-contain p-8' : 'h-full w-full object-cover'}
                       />
                     </div>
@@ -167,7 +167,7 @@ export default function Story() {
         {/* Closing, over the hand-picking photo */}
         <section aria-labelledby="legacy-title" className="tone-dark relative isolate overflow-hidden py-28 md:py-40">
           <Img src="/img/story-women-picking" alt="" sizes="100vw" width={716} height={428} position="40% 55%" className="absolute inset-0 -z-20 h-full w-full" />
-          <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_center,rgb(2_33_17/0.78)_0%,rgb(2_33_17/0.93)_60%,#022111_100%)]" />
+          <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_center,rgb(18_33_28/0.78)_0%,rgb(18_33_28/0.93)_60%,#12211C_100%)]" />
           <BeanWatermark className="-left-24 top-16 hidden w-[22rem] lg:block" />
           <div className="container-site relative">
             <div className="reveal mx-auto max-w-3xl text-center">

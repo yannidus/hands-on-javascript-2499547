@@ -398,7 +398,7 @@ export default function InquiryForm() {
             }}
             aria-invalid={visibleError('consent') ? 'true' : undefined}
             aria-describedby={visibleError('consent') ? `${id('consent')}-error` : undefined}
-            className="mt-0.5 h-5 w-5 shrink-0 cursor-pointer rounded accent-[#D9BA68]"
+            className="mt-0.5 h-5 w-5 shrink-0 cursor-pointer rounded accent-[#C8C5A5]"
           />
           <span>
             I agree to The Bean Box contacting me about this inquiry and to the{' '}

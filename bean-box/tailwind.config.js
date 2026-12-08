@@ -14,9 +14,9 @@ export default {
         accent: tone('accent'),
         hi: tone('hi'),
         // Fixed brand colours (primary + secondary)
-        forest: '#022111',
-        sage: '#F4E9CC',
-        gold: '#D9BA68',
+        forest: '#12211C',
+        sage: '#C8C5A5',
+        gold: '#C9A96E',
         brown: '#3B2A26',
         moss: '#557769',
         mist: '#D9D9D9',
