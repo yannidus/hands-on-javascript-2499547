@@ -11,22 +11,22 @@
   }
   :root,
   .tone-dark {
-    --c-bg: 18 33 28; /* forest #12211C */
+    --c-bg: 2 33 17; /* emerald #022111 (business card) */
     --c-fg: 255 255 255; /* white */
-    --c-head: 200 197 165; /* sage #C8C5A5 */
-    --c-accent: 201 169 110; /* gold #C9A96E: hairlines, labels, numbers */
-    --c-hi: 201 169 110; /* gold */
+    --c-head: 245 220 152; /* light gold foil #F5DC98 */
+    --c-accent: 217 186 104; /* gold foil #D9BA68: hairlines, labels, numbers */
+    --c-hi: 217 186 104; /* gold */
   }
   /* The kiosk's body green, used for the hero */
   .tone-machine {
-    --c-bg: 24 36 32; /* #182420 */
+    --c-bg: 2 33 17; /* emerald #022111 */
   }
   .tone-light {
-    --c-bg: 200 197 165; /* sage */
-    --c-fg: 18 33 28; /* forest */
-    --c-head: 18 33 28;
-    --c-accent: 18 33 28;
-    --c-hi: 59 42 38; /* coffee brown #3B2A26 */
+    --c-bg: 244 233 204; /* warm parchment #F4E9CC */
+    --c-fg: 2 33 17; /* emerald */
+    --c-head: 2 33 17;
+    --c-accent: 2 33 17;
+    --c-hi: 122 92 24; /* deep gold #7A5C18 */
   }
   .tone-dark,
   .tone-light {
@@ -34,7 +34,7 @@
   }
 
   html {
-    background: #12211C;
+    background: #022111;
     color: #FFFFFF;
     scroll-behavior: smooth;
     scroll-padding-top: 5rem;
@@ -49,7 +49,7 @@
   }
   h1, h2, h3, h4 { @apply font-display; }
   main > section { overflow-x: clip; }
-  ::selection { background: #C8C5A5; color: #12211C; }
+  ::selection { background: #D9BA68; color: #022111; }
   :focus-visible {
     outline: 2px solid rgb(var(--c-accent));
     outline-offset: 3px;
@@ -100,20 +100,20 @@
   .tone-dark.lux,
   .lux.tone-dark {
     background:
-      radial-gradient(80% 60% at 50% 0%, rgb(201 169 110 / 0.07), transparent 70%),
-      radial-gradient(120% 90% at 50% 100%, rgb(5 12 9 / 0.55), transparent 70%),
+      radial-gradient(80% 60% at 50% 0%, rgb(217 186 104 / 0.08), transparent 70%),
+      radial-gradient(120% 90% at 50% 100%, rgb(0 10 4 / 0.6), transparent 70%),
       rgb(var(--c-bg));
   }
   .tone-light.lux {
     background:
       radial-gradient(70% 60% at 15% 10%, rgb(255 255 255 / 0.28), transparent 65%),
-      radial-gradient(60% 60% at 90% 100%, rgb(59 42 38 / 0.08), transparent 70%),
+      radial-gradient(60% 60% at 90% 100%, rgb(122 92 24 / 0.08), transparent 70%),
       rgb(var(--c-bg));
   }
   /* Thin gold rule with fading ends */
   .gold-line {
     height: 1px;
-    background: linear-gradient(90deg, transparent, #C9A96E 20%, #C9A96E 80%, transparent);
+    background: linear-gradient(90deg, transparent, #D9BA68 20%, #D9BA68 80%, transparent);
     opacity: 0.6;
   }
 
@@ -165,7 +165,7 @@
     background-size: 340px 360px;
   }
   .bean-bg.lux {
-    background-image: radial-gradient(80% 60% at 50% 0%, rgb(201 169 110 / 0.08), transparent 70%), radial-gradient(120% 90% at 50% 100%, rgb(5 12 9 / 0.55), transparent 70%), var(--bean);
+    background-image: radial-gradient(80% 60% at 50% 0%, rgb(217 186 104 / 0.09), transparent 70%), radial-gradient(120% 90% at 50% 100%, rgb(0 10 4 / 0.6), transparent 70%), var(--bean);
     background-size: auto, auto, 340px 360px;
   }
 
@@ -187,7 +187,7 @@
   .field[aria-invalid='true'] { border-color: rgb(var(--c-hi)); border-width: 2px; }
   select.field {
     appearance: none;
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23C8C5A5' stroke-width='1.5'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E");
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%23D9BA68' stroke-width='1.5'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E");
     background-repeat: no-repeat;
     background-position: right 1rem center;
     padding-right: 2.5rem;
@@ -215,7 +215,7 @@
   isolation: isolate;
   background:
     radial-gradient(70% 60% at 15% 10%, rgb(255 255 255 / 0.28), transparent 65%),
-    radial-gradient(60% 60% at 90% 100%, rgb(59 42 38 / 0.08), transparent 70%),
+    radial-gradient(60% 60% at 90% 100%, rgb(122 92 24 / 0.08), transparent 70%),
     rgb(var(--c-bg));
 }
 .tone-light.bean-bg::before {

@@ -7,7 +7,7 @@ import { IMAGES, STEPS } from '../data/content.js';
 export default function Hero() {
   return (
     <>
-      {/* Hero on the kiosk's own green (#182420) with the bean pattern, after the guideline cover layout */}
+      {/* Hero on the business-card emerald (#022111) with the bean pattern, after the guideline cover layout */}
       <section id="top" aria-labelledby="hero-title" className="tone-dark tone-machine bean-bg lux relative overflow-hidden">
         <div
           className="container-site relative grid items-center gap-10 pb-14 lg:min-h-[100svh] lg:grid-cols-[1fr_1fr] lg:gap-6 lg:pb-16"
@@ -53,7 +53,7 @@ export default function Hero() {
           {/* The kiosk on sage, with two static concentric rings */}
           <div className="reveal relative mx-auto w-full max-w-[34rem] lg:max-w-none" style={{ '--reveal-delay': '150ms' }}>
             <div aria-hidden="true" className="pointer-events-none absolute inset-0 grid place-items-center">
-              <div className="absolute aspect-square w-[105%] rounded-full bg-[radial-gradient(circle,rgb(85_119_105/0.8)_0%,rgb(201_169_110/0.22)_45%,transparent_70%)] blur-2xl" />
+              <div className="absolute aspect-square w-[105%] rounded-full bg-[radial-gradient(circle,rgb(30_90_55/0.8)_0%,rgb(217_186_104/0.24)_45%,transparent_70%)] blur-2xl" />
               <div className="absolute aspect-square w-[96%] rounded-full border border-accent/35" />
               <div className="absolute aspect-square w-[72%] rounded-full border border-accent/20" />
             </div>
