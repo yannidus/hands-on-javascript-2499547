@@ -1329,6 +1329,14 @@ p {
   border-top: 1px solid var(--gold);
 }
 
+.site-footer .logo-mark {
+  border-color: var(--gold-dark);
+}
+
+.site-footer .logo-mark svg {
+  fill: var(--gold-dark);
+}
+
 .footer-grid {
   display: grid;
   grid-template-columns: 1.4fr 1fr 1fr;
