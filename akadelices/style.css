@@ -478,13 +478,36 @@ p {
   padding: 132px 0;
 }
 
-.section-tint {
-  background: var(--tint);
+/* Forest green chapters, footer and quote card: light text, gold accents */
+.section-tint,
+.section-dark,
+.site-footer,
+.quote-card {
+  --ink: #fbf6e1;
+  --muted: #c8c5a5;
+  --sage-dark: #fbf6e1;
+  --gold-dark: #c9a96e;
+  --line: rgba(251, 246, 225, 0.18);
+  background: var(--forest);
+  color: var(--ink);
 }
 
-.section-dark {
-  background: var(--tint);
-  color: var(--ink);
+/* Buttons on forest green */
+:is(.section-tint, .section-dark) .btn:not(.btn-ghost) {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--forest);
+}
+
+:is(.section-tint, .section-dark) .btn:not(.btn-ghost):hover {
+  background: #d6ba84;
+  border-color: #d6ba84;
+}
+
+:is(.section-tint, .section-dark) .btn-ghost:hover {
+  background: #fbf6e1;
+  border-color: #fbf6e1;
+  color: var(--forest);
 }
 
 .section-dark .lead {
@@ -546,7 +569,7 @@ p {
   max-width: 760px;
   padding: 48px 40px 52px;
   border: 1px solid var(--gold);
-  background: var(--cream);
+  background: rgba(251, 246, 225, 0.04);
 }
 
 .philosophy p {
@@ -821,7 +844,7 @@ p {
 }
 
 .wheel-core {
-  fill: var(--tint);
+  fill: var(--forest);
   stroke: var(--gold);
   stroke-width: 1.5;
 }
@@ -832,7 +855,7 @@ p {
 
 .wheel-core-text {
   font: italic 600 22px var(--font-display);
-  fill: var(--sage-dark);
+  fill: #fbf6e1;
   text-anchor: middle;
 }
 
@@ -1068,7 +1091,7 @@ p {
 }
 
 .feature-list-dark li {
-  background: var(--cream);
+  background: rgba(251, 246, 225, 0.05);
 }
 
 /* Success story */
@@ -1098,7 +1121,6 @@ p {
   margin: 0;
   padding: 44px 36px 44px;
   border: 1px solid var(--gold);
-  background: var(--tint);
   color: var(--ink);
   text-align: center;
 }
@@ -1326,8 +1348,6 @@ p {
 /* Footer */
 .site-footer {
   padding: 96px 0 36px;
-  background: var(--tint);
-  color: var(--ink);
   border-top: 1px solid var(--gold);
 }
 
