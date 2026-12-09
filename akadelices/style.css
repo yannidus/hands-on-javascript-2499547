@@ -19,7 +19,6 @@
   --shadow: 0 24px 48px rgba(18, 33, 28, 0.07);
   --font-body: "Montserrat", system-ui, -apple-system, "Segoe UI", sans-serif;
   --font-head: "Montserrat", system-ui, -apple-system, "Segoe UI", sans-serif;
-  --frame-inset: 14px;
   --font-display: "Cormorant Garamond", "Cormorant", Georgia, "Times New Roman", serif;
 }
 
@@ -41,16 +40,6 @@ body {
   line-height: 1.85;
   color: var(--ink);
   background: var(--cream);
-}
-
-/* Thin gold frame inset from every edge of the screen */
-body::after {
-  content: "";
-  position: fixed;
-  inset: var(--frame-inset);
-  z-index: 60;
-  border: 1px solid #c8c5a5;
-  pointer-events: none;
 }
 
 img,
@@ -218,58 +207,6 @@ p {
   width: 100%;
 }
 
-/* Top bar */
-.topbar {
-  background: var(--forest);
-  color: #ffedad;
-  font-family: var(--font-head);
-  font-size: 0.74rem;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-}
-
-.topbar-inner {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px 24px;
-  padding: 22px 0 14px;
-}
-
-.topbar-note {
-  margin: 0;
-  letter-spacing: 0.04em;
-}
-
-.topbar-actions {
-  display: flex;
-  align-items: center;
-  gap: 20px;
-}
-
-.topbar-email {
-  color: #ffedad;
-  text-decoration: none;
-  text-transform: none;
-  letter-spacing: 0.06em;
-  font-size: 0.85rem;
-}
-
-.topbar-email:hover {
-  text-decoration: underline;
-}
-
-.topbar .btn {
-  background: #ffedad;
-  border-color: #ffedad;
-  color: var(--forest);
-}
-
-.topbar .btn:hover {
-  background: #fffdf5;
-  border-color: #fffdf5;
-}
-
 /* Header */
 .site-header {
   position: sticky;
@@ -284,8 +221,7 @@ p {
   box-shadow: 0 10px 30px rgba(18, 33, 28, 0.06);
 }
 
-.header-inner,
-.topbar-inner {
+.header-inner {
   width: min(1280px, 100% - 72px);
 }
 
@@ -770,17 +706,14 @@ p {
 }
 
 .ba-extra {
-  max-width: 220px;
-  margin: 36px 0 0;
+  max-width: 520px;
+  margin: 40px 0 0;
 }
 
 .ba-extra img {
   width: 100%;
-  aspect-ratio: 3 / 4;
-  object-fit: cover;
-  border: 1px solid var(--gold);
-  padding: 6px;
-  background: var(--cream);
+  height: auto;
+  box-shadow: 0 30px 60px rgba(18, 33, 28, 0.25);
 }
 
 .ba-extra figcaption {
@@ -1562,19 +1495,8 @@ p {
 }
 
 @media (max-width: 760px) {
-  .topbar-inner {
-    flex-direction: column;
-    text-align: center;
-  }
-
-  .header-inner,
-  .topbar-inner {
+  .header-inner {
     width: min(1280px, 100% - 40px);
-  }
-
-  .topbar-actions {
-    flex-direction: column;
-    gap: 10px;
   }
 
   .before-after-tall {
@@ -1593,10 +1515,6 @@ p {
 
   .specs {
     grid-template-columns: 1fr;
-  }
-
-  .ba-extra {
-    max-width: 180px;
   }
 
   .team,
@@ -1642,10 +1560,6 @@ p {
   .back-to-top {
     right: 20px;
     bottom: 20px;
-  }
-
-  :root {
-    --frame-inset: 8px;
   }
 }
 
