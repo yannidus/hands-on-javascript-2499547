@@ -8,9 +8,9 @@
   --sage-mist: #eceadb;
   --gold: #c9a96e;
   --gold-dark: #5e4a1c;
-  --cream: #fbf6e1;
+  --cream: #ffedad;
   --tint: #c8c5a5;
-  --card: #fffdf5;
+  --card: #fff8dc;
   --ink: var(--forest);
   --muted: #34423c;
   --line: rgba(18, 33, 28, 0.16);
@@ -178,7 +178,7 @@ p {
 .btn-accent {
   background: var(--forest);
   border-color: var(--forest);
-  color: #fbf6e1;
+  color: #ffedad;
 }
 
 .btn-accent:hover {
@@ -199,8 +199,8 @@ p {
 }
 
 .btn-light {
-  background: #fbf6e1;
-  border-color: #fbf6e1;
+  background: #ffedad;
+  border-color: #ffedad;
   color: var(--forest);
 }
 
@@ -221,7 +221,7 @@ p {
 /* Top bar */
 .topbar {
   background: var(--forest);
-  color: #fbf6e1;
+  color: #ffedad;
   font-family: var(--font-head);
   font-size: 0.74rem;
   letter-spacing: 0.16em;
@@ -248,7 +248,7 @@ p {
 }
 
 .topbar-email {
-  color: #fbf6e1;
+  color: #ffedad;
   text-decoration: none;
   text-transform: none;
   letter-spacing: 0.06em;
@@ -260,8 +260,8 @@ p {
 }
 
 .topbar .btn {
-  background: #fbf6e1;
-  border-color: #fbf6e1;
+  background: #ffedad;
+  border-color: #ffedad;
   color: var(--forest);
 }
 
@@ -431,9 +431,9 @@ p {
   inset: 0;
   background: linear-gradient(
     90deg,
-    rgba(251, 246, 225, 0.97) 0%,
-    rgba(251, 246, 225, 0.9) 48%,
-    rgba(251, 246, 225, 0.25) 100%
+    rgba(255, 237, 173, 0.97) 0%,
+    rgba(255, 237, 173, 0.9) 48%,
+    rgba(255, 237, 173, 0.25) 100%
   );
 }
 
@@ -494,19 +494,19 @@ p {
 .section-dark,
 .site-footer,
 .quote-card {
-  --ink: #fbf6e1;
+  --ink: #ffedad;
   --muted: #c8c5a5;
-  --sage-dark: #fbf6e1;
+  --sage-dark: #ffedad;
   --gold-dark: #c9a96e;
-  --line: rgba(251, 246, 225, 0.18);
+  --line: rgba(255, 237, 173, 0.18);
   background: var(--forest);
   color: var(--ink);
 }
 
 /* Buttons on forest green */
 :is(.section-tint, .section-dark) .btn:not(.btn-ghost) {
-  background: #fbf6e1;
-  border-color: #fbf6e1;
+  background: #ffedad;
+  border-color: #ffedad;
   color: var(--forest);
 }
 
@@ -516,8 +516,8 @@ p {
 }
 
 :is(.section-tint, .section-dark) .btn-ghost:hover {
-  background: #fbf6e1;
-  border-color: #fbf6e1;
+  background: #ffedad;
+  border-color: #ffedad;
   color: var(--forest);
 }
 
@@ -580,7 +580,7 @@ p {
   max-width: 760px;
   padding: 48px 40px 52px;
   border: 1px solid var(--gold);
-  background: rgba(251, 246, 225, 0.04);
+  background: rgba(255, 237, 173, 0.04);
 }
 
 .philosophy p {
@@ -866,7 +866,7 @@ p {
 
 .wheel-core-text {
   font: italic 600 22px var(--font-display);
-  fill: #fbf6e1;
+  fill: #ffedad;
   text-anchor: middle;
 }
 
@@ -1102,7 +1102,7 @@ p {
 }
 
 .feature-list-dark li {
-  background: rgba(251, 246, 225, 0.05);
+  background: rgba(255, 237, 173, 0.05);
 }
 
 /* Success story */
@@ -1463,7 +1463,7 @@ p {
   width: 26px;
   height: 26px;
   fill: none;
-  stroke: #fbf6e1;
+  stroke: #ffedad;
   stroke-width: 1.8;
   stroke-linecap: round;
   stroke-linejoin: round;
@@ -1617,7 +1617,7 @@ p {
   }
 
   .hero::after {
-    background: rgba(251, 246, 225, 0.88);
+    background: rgba(255, 237, 173, 0.88);
   }
 
   .prose-large,
