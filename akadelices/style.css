@@ -629,9 +629,10 @@ p {
 /* Team */
 .team {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 24px;
-  margin-top: 48px;
+  max-width: 960px;
+  margin: 48px auto 0;
 }
 
 .team-member {
@@ -1171,10 +1172,6 @@ p {
 
   .approach li {
     flex-basis: 100%;
-  }
-
-  .team {
-    grid-template-columns: repeat(2, 1fr);
   }
 
   .story-aside {
