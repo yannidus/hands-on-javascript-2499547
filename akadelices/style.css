@@ -362,6 +362,12 @@ p {
   white-space: nowrap;
 }
 
+.nav-actions {
+  display: flex;
+  gap: 10px;
+  margin-left: 6px;
+}
+
 .site-nav a:not(.btn) {
   color: var(--ink);
   text-decoration: none;
@@ -1470,7 +1476,7 @@ p {
 }
 
 /* Responsive */
-@media (max-width: 1080px) {
+@media (max-width: 1120px) {
   .nav-toggle {
     display: block;
   }
@@ -1499,8 +1505,12 @@ p {
     border-bottom: 1px solid var(--line);
   }
 
+  .nav-actions {
+    flex-direction: column;
+    margin: 14px 0 0;
+  }
+
   .site-nav .btn {
-    margin-top: 14px;
     text-align: center;
   }
 }
