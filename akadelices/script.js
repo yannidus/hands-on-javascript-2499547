@@ -95,3 +95,48 @@ form.addEventListener("submit", (event) => {
     "success"
   );
 });
+
+// Before & after sliders
+document.querySelectorAll(".ba-slider").forEach((slider) => {
+  const range = slider.querySelector(".ba-range");
+  range.addEventListener("input", () => {
+    slider.style.setProperty("--pos", `${range.value}%`);
+  });
+});
+
+// Reveal sections gently as they scroll into view
+const revealSelector = [
+  ".section .chapter",
+  ".section h2",
+  ".approach li",
+  ".team-member",
+  ".ba-feature",
+  ".ba-row",
+  ".homes > *",
+  ".feature-list li",
+  ".story-text",
+  ".story-aside",
+  ".philosophy",
+  ".vision",
+  ".faq",
+  ".contact-form",
+  ".wheel",
+].join(",");
+const revealItems = document.querySelectorAll(revealSelector);
+
+if ("IntersectionObserver" in window) {
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { rootMargin: "0px 0px -8% 0px" }
+  );
+  revealItems.forEach((item) => observer.observe(item));
+} else {
+  revealItems.forEach((item) => item.classList.add("is-visible"));
+}

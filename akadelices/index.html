@@ -28,6 +28,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css" />
+    <script>document.documentElement.classList.add("js-reveal");</script>
     <script src="script.js" defer></script>
   </head>
   <body>
@@ -58,12 +59,11 @@
           <span class="bar"></span><span class="bar"></span><span class="bar"></span>
         </button>
         <nav id="site-nav" class="site-nav">
-          <a href="#about">About</a>
+          <a href="#story">Our Story</a>
           <a href="#how">Approach</a>
-          <a href="#team">Team</a>
           <a href="#work">Portfolio</a>
-          <a href="#families">Families</a>
-          <a href="#providers">Providers</a>
+          <a href="#families">Homes</a>
+          <a href="#team">Founders</a>
           <a href="#apply">Apply</a>
           <a class="btn btn-small" href="#contact">Contact us</a>
         </nav>
@@ -89,15 +89,72 @@
             rentals, and creates long-term value for both residents and investors.
           </p>
           <div class="hero-actions">
-            <a class="btn btn-accent" href="#families">Rent a home</a>
-            <a class="btn btn-ghost" href="#contact" data-interest="partner">Invest with us</a>
+            <a class="btn btn-accent" href="#story">Discover our story</a>
+            <a class="btn btn-ghost" href="#families">Rent a home</a>
           </div>
         </div>
       </section>
 
-      <!-- About: vision and who we are -->
-      <section class="section" id="about">
+      <!-- 01 Our beginning -->
+      <section class="section" id="story">
+        <div class="container">
+          <div class="center">
+            <p class="chapter"><span>01</span> Our beginning</p>
+            <h2>It started with one house.</h2>
+          </div>
+          <div class="story">
+            <div class="story-text prose">
+              <p>
+                Four years ago, we purchased and renovated a house in an underserved
+                community. During that time, we met N., who was working for his brother
+                next door. He approached us with a vision: he wanted to rent the house and
+                turn it into a group home.
+              </p>
+              <p>
+                At the time, N. had no established credit score or startup capital. What
+                he did have was a strong understanding of the community, valuable
+                connections, and the determination to build his business.
+              </p>
+              <p>
+                We believed in his potential and worked with him to get started. We furnished
+                the house, signed a letter of intent, and allowed him to pay weekly,
+                understanding that building a client base would take time.
+              </p>
+              <p>
+                Today, N. is meeting his full rental commitments, has been with us for
+                three years, and is preparing to expand his business.
+              </p>
+              <p>
+                Watching his progress has been incredibly rewarding. His story reminds us
+                that someone&rsquo;s starting point does not define their potential.
+                Sometimes, a little flexibility and the opportunity to get started can make a
+                lasting difference.
+              </p>
+            </div>
+            <aside class="story-aside">
+              <blockquote class="quote-card">
+                <span class="quote-marks" aria-hidden="true">&ldquo;&rdquo;</span>
+                <p>Someone&rsquo;s starting point does not define their potential.</p>
+                <footer>
+                  <cite>The Akadelices team</cite>
+                  <span>On N., our tenant for three years</span>
+                </footer>
+              </blockquote>
+              <ul class="story-facts">
+                <li><strong>3 years</strong><span>as our tenant</span></li>
+                <li><strong>Weekly</strong><span>payments to get started</span></li>
+                <li><strong>Furnished</strong><span>home, ready to open</span></li>
+                <li><strong>Growing</strong><span>and preparing to expand</span></li>
+              </ul>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- 02 What we believe -->
+      <section class="section section-tint" id="about">
         <div class="container narrow center">
+          <p class="chapter"><span>02</span> What we believe</p>
           <h2>Our Vision</h2>
           <p class="vision">
             To transform underserved neighborhoods into thriving, inclusive, and sustainable
@@ -118,10 +175,11 @@
         </div>
       </section>
 
-      <!-- Our approach -->
-      <section class="section section-tint" id="how">
+      <!-- 03 How we do it -->
+      <section class="section" id="how">
         <div class="container">
           <div class="narrow center">
+            <p class="chapter"><span>03</span> How we do it</p>
             <h2>Our Approach</h2>
             <p class="prose-large">
               We believe neighborhood revitalization should benefit the people who already
@@ -202,34 +260,214 @@
         </div>
       </section>
 
-      <!-- Commitment and philosophy -->
-      <section class="section section-dark" id="commitment">
-        <div class="container narrow center">
-          <h2>Our Commitment</h2>
-          <p class="prose-large commitment-text">
-            We measure success not only through property appreciation and rental income, but
-            also through the positive impact our investments have on residents and
-            neighborhoods. Our goal is to demonstrate that responsible real estate investment
-            and meaningful community development can go hand in hand&mdash;creating
-            attractive returns for investors while giving neglected homes a new purpose and
-            helping existing communities flourish.
-          </p>
-          <blockquote class="philosophy">
-            <span class="quote-marks" aria-hidden="true">&ldquo;&rdquo;</span>
-            <p>
-              We don&rsquo;t just invest in properties. We invest in people, restore
-              neighborhoods, and build communities.
+      <!-- 04 The transformation -->
+      <section class="section section-dark" id="work">
+        <div class="container">
+          <div class="narrow center">
+            <p class="chapter"><span>04</span> The transformation</p>
+            <h2>Before &amp; After</h2>
+            <p class="prose-large">
+              Vacant, neglected homes, restored with care. Drag the slider to see the
+              difference.
             </p>
-            <cite>Our Philosophy</cite>
-          </blockquote>
+          </div>
+
+          <div class="ba-feature">
+              <div class="ba-slider ba-wide" style="--pos: 50%">
+                <img class="ba-img" src="images/exterior-2-after.jpg" alt="The same house after renovation: painted white brick, new dark roof and gutters, and black porch railings" width="1000" height="550" loading="lazy" />
+                <div class="ba-before">
+                  <img class="ba-img" src="images/exterior-2-before.jpg" alt="A red brick ranch house before renovation, with a worn roof and white porch railings" width="1000" height="553" loading="lazy" />
+                </div>
+                <span class="ba-handle" aria-hidden="true"></span>
+                <input
+                  class="ba-range"
+                  type="range"
+                  min="0"
+                  max="100"
+                  value="50"
+                  aria-label="Compare before and after: Exterior"
+                />
+              </div>
+            <div class="ba-text">
+              <h3>Exterior</h3>
+              <p>Painted brick, a new roof and gutters, a refreshed porch, and new landscaping.</p>
+            </div>
+          </div>
+
+          <div class="ba-row">
+            <div class="ba-text">
+              <h3>Kitchen</h3>
+              <p>
+                Water-damaged walls and a bare subfloor became a bright kitchen with white
+                shaker cabinets, subway tile, stainless appliances, and new plank flooring.
+              </p>
+            </div>
+              <div class="ba-slider ba-tall" style="--pos: 50%">
+                <img class="ba-img" src="images/kitchen-after.jpg" alt="The kitchen after renovation: white shaker cabinets, subway tile backsplash, stainless appliances, pendant lights, and new plank flooring" width="900" height="1200" loading="lazy" />
+                <div class="ba-before">
+                  <img class="ba-img" src="images/kitchen-before.jpg" alt="The kitchen before renovation: water-damaged walls, no cabinets, and a bare subfloor" width="1200" height="900" loading="lazy" />
+                </div>
+                <span class="tag ba-tag-before">Before</span>
+                <span class="tag tag-after ba-tag-after">After</span>
+                <span class="ba-handle" aria-hidden="true"></span>
+                <input
+                  class="ba-range"
+                  type="range"
+                  min="0"
+                  max="100"
+                  value="50"
+                  aria-label="Compare before and after: Kitchen"
+                />
+              </div>
+          </div>
+
+          <div class="ba-row ba-row-reverse">
+            <div class="ba-text">
+              <h3>Hallway</h3>
+              <p>
+                Bright yellow walls and a stained floor, refreshed with clean white walls, new
+                trim, and wood-look plank flooring.
+              </p>
+            </div>
+              <div class="ba-slider ba-tall" style="--pos: 50%">
+                <img class="ba-img" src="images/hallway-after.jpg" alt="The hallway after renovation: fresh white walls, new trim, and wood-look plank flooring" width="900" height="1200" loading="lazy" />
+                <div class="ba-before">
+                  <img class="ba-img" src="images/hallway-before.jpg" alt="The hallway before renovation: bright yellow walls and a stained, bare floor" width="900" height="1200" loading="lazy" />
+                </div>
+                <span class="tag ba-tag-before">Before</span>
+                <span class="tag tag-after ba-tag-after">After</span>
+                <span class="ba-handle" aria-hidden="true"></span>
+                <input
+                  class="ba-range"
+                  type="range"
+                  min="0"
+                  max="100"
+                  value="50"
+                  aria-label="Compare before and after: Hallway"
+                />
+              </div>
+          </div>
+
+          <div class="ba-row">
+            <div class="ba-text">
+              <h3>Bathrooms</h3>
+              <p>
+                A dated bath rebuilt with a new tub surround, a white vanity, matte black
+                fixtures, and tile flooring.
+              </p>
+              <figure class="ba-extra">
+                <img
+                  src="images/bathroom-2-after.jpg"
+                  alt="A second renovated bathroom with a glass-enclosed marble-look tile shower, white vanity, and black fixtures"
+                  width="900"
+                  height="1200"
+                  loading="lazy"
+                />
+                <figcaption>A second bathroom, finished with a glass-enclosed tile shower.</figcaption>
+              </figure>
+            </div>
+              <div class="ba-slider ba-tall" style="--pos: 50%">
+                <img class="ba-img" src="images/bathroom-after.jpg" alt="A bathroom after renovation: new tub surround, white vanity with black fixtures, round mirror, and tile floor" width="900" height="1200" loading="lazy" />
+                <div class="ba-before">
+                  <img class="ba-img" src="images/bathroom-before.jpg" alt="A bathroom before renovation: dated vanity, stained walls, and a bare floor" width="900" height="1200" loading="lazy" />
+                </div>
+                <span class="tag ba-tag-before">Before</span>
+                <span class="tag tag-after ba-tag-after">After</span>
+                <span class="ba-handle" aria-hidden="true"></span>
+                <input
+                  class="ba-range"
+                  type="range"
+                  min="0"
+                  max="100"
+                  value="50"
+                  aria-label="Compare before and after: Bathroom"
+                />
+              </div>
+          </div>
         </div>
       </section>
 
-      <!-- Team -->
-      <section class="section" id="team">
+      <!-- 05 The homes -->
+      <section class="section" id="families">
+        <div class="container two-col align-center homes">
+          <figure class="homes-image">
+            <img
+              src="images/kitchen-after.jpg"
+              alt="A renovated kitchen with white shaker cabinets, stainless appliances, and plank flooring"
+              width="900"
+              height="1200"
+              loading="lazy"
+            />
+          </figure>
+          <div>
+            <p class="chapter"><span>05</span> The homes</p>
+            <h2>Every home, ready for living</h2>
+            <p class="lead">
+              We lease beautifully renovated, fully furnished, and professionally managed
+              homes, and we prioritize outreach to people who already live in the
+              neighborhood.
+            </p>
+            <dl class="specs">
+              <div>
+                <dt>Fully furnished</dt>
+                <dd>Move in without the upfront cost of furnishing a household.</dd>
+              </div>
+              <div>
+                <dt>Beautifully renovated</dt>
+                <dd>Quality renovations, sustainable improvements, and thoughtful design.</dd>
+              </div>
+              <div>
+                <dt>Professionally managed</dt>
+                <dd>Well-maintained homes and a team that responds when you need us.</dd>
+              </div>
+              <div>
+                <dt>Neighbors first</dt>
+                <dd>We prioritize outreach to residents who already call the neighborhood home.</dd>
+              </div>
+            </dl>
+            <a class="btn" href="#contact" data-interest="rent">Ask about available homes</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Providers -->
+      <section class="section section-dark" id="providers">
+        <div class="container two-col align-center">
+          <ul class="feature-list feature-list-dark">
+            <li>
+              <h3>Move-in-ready homes</h3>
+              <p>Freshly renovated properties suited to shared, supportive living.</p>
+            </li>
+            <li>
+              <h3>Long-term leases</h3>
+              <p>Stable terms so you can focus on your residents, not on moving.</p>
+            </li>
+            <li>
+              <h3>Responsive landlord</h3>
+              <p>Maintenance requests handled promptly by a team that cares.</p>
+            </li>
+            <li>
+              <h3>Built around your needs</h3>
+              <p>Tell us your requirements and we&rsquo;ll look for the right fit.</p>
+            </li>
+          </ul>
+          <div>
+            <h2>A landlord who understands your mission</h2>
+            <p class="lead">
+              We lease homes to licensed group home operators and care providers who serve
+              their residents with dignity. Let us know what you&rsquo;re looking for.
+            </p>
+            <a class="btn btn-light" href="#contact" data-interest="lease">Ask about available homes</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 06 The people -->
+      <section class="section section-tint" id="team">
         <div class="container">
           <div class="narrow center">
-            <h2>Meet our team</h2>
+            <p class="chapter"><span>06</span> The people</p>
+            <h2>Meet our founders</h2>
             <p class="prose-large">
               We are a team committed to transforming underserved neighborhoods across the
               Carolinas into thriving, inclusive communities, and to treating every resident
@@ -274,156 +512,31 @@
         </div>
       </section>
 
-      <!-- Our work -->
-      <section class="section section-tint" id="work">
-        <div class="container">
-          <h2 class="center">Before &amp; After</h2>
-          <p class="lead center-block">
-            A vacant, neglected house in the Charlotte area, restored into a beautifully
-            renovated home, ready for the people who will call it home.
+      <!-- 07 Our promise -->
+      <section class="section section-dark" id="commitment">
+        <div class="container narrow center">
+          <p class="chapter"><span>07</span> Our promise</p>
+          <h2>Our Commitment</h2>
+          <p class="prose-large commitment-text">
+            We measure success not only through property appreciation and rental income, but
+            also through the positive impact our investments have on residents and
+            neighborhoods. Our goal is to demonstrate that responsible real estate investment
+            and meaningful community development can go hand in hand&mdash;creating
+            attractive returns for investors while giving neglected homes a new purpose and
+            helping existing communities flourish.
           </p>
-          <div class="ba-project">
-            <h3>Exterior</h3>
-            <p class="ba-caption">Painted brick, a new roof and gutters, a refreshed porch, and new landscaping.</p>
-            <div class="before-after">
-              <figure>
-                <img
-                  src="images/exterior-2-before.jpg"
-                  alt="A red brick ranch house before renovation, with a worn roof and white porch railings"
-                  width="1000"
-                  height="553"
-                  loading="lazy"
-                />
-              </figure>
-              <figure>
-                <img
-                  src="images/exterior-2-after.jpg"
-                  alt="The same house after renovation: painted white brick, new dark roof and gutters, and black porch railings"
-                  width="1000"
-                  height="550"
-                  loading="lazy"
-                />
-              </figure>
-            </div>
-          </div>
-          <div class="ba-project">
-            <h3>Kitchen</h3>
-            <div class="before-after before-after-tall">
-              <figure>
-                <img
-                  src="images/kitchen-before.jpg"
-                  alt="The kitchen before renovation: water-damaged walls, no cabinets, and a bare subfloor"
-                  width="1200"
-                  height="900"
-                  loading="lazy"
-                />
-                <figcaption><span class="tag">Before</span></figcaption>
-              </figure>
-              <figure>
-                <img
-                  src="images/kitchen-after.jpg"
-                  alt="The kitchen after renovation: white shaker cabinets, subway tile backsplash, stainless appliances, pendant lights, and new plank flooring"
-                  width="900"
-                  height="1200"
-                  loading="lazy"
-                />
-                <figcaption><span class="tag tag-after">After</span></figcaption>
-              </figure>
-            </div>
-          </div>
-          <div class="ba-project">
-            <h3>Hallway</h3>
-            <div class="before-after before-after-tall">
-              <figure>
-                <img
-                  src="images/hallway-before.jpg"
-                  alt="The hallway before renovation: bright yellow walls and a stained, bare floor"
-                  width="900"
-                  height="1200"
-                  loading="lazy"
-                />
-                <figcaption><span class="tag">Before</span></figcaption>
-              </figure>
-              <figure>
-                <img
-                  src="images/hallway-after.jpg"
-                  alt="The hallway after renovation: fresh white walls, new trim, and wood-look plank flooring"
-                  width="900"
-                  height="1200"
-                  loading="lazy"
-                />
-                <figcaption><span class="tag tag-after">After</span></figcaption>
-              </figure>
-            </div>
-          </div>
-          <div class="ba-project">
-            <h3>Bathrooms</h3>
-            <div class="before-after before-after-tall before-after-three">
-              <figure>
-                <img
-                  src="images/bathroom-before.jpg"
-                  alt="A bathroom before renovation: dated vanity, stained walls, and a bare floor"
-                  width="900"
-                  height="1200"
-                  loading="lazy"
-                />
-                <figcaption><span class="tag">Before</span></figcaption>
-              </figure>
-              <figure>
-                <img
-                  src="images/bathroom-after.jpg"
-                  alt="A bathroom after renovation: new tub surround, white vanity with black fixtures, round mirror, and tile floor"
-                  width="900"
-                  height="1200"
-                  loading="lazy"
-                />
-                <figcaption><span class="tag tag-after">After</span></figcaption>
-              </figure>
-              <figure>
-                <img
-                  src="images/bathroom-2-after.jpg"
-                  alt="A second renovated bathroom with a glass-enclosed marble-look tile shower, white vanity, and black fixtures"
-                  width="900"
-                  height="1200"
-                  loading="lazy"
-                />
-                <figcaption><span class="tag tag-after">After</span></figcaption>
-              </figure>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Families -->
-      <section class="section" id="families">
-        <div class="container two-col align-center">
-          <div>
-            <h2>A quality home where your family can put down roots</h2>
-            <p class="lead">
-              We lease beautifully renovated, fully furnished, and professionally managed
-              homes, and we prioritize outreach to people who already live in the
-              neighborhood.
+          <blockquote class="philosophy">
+            <span class="quote-marks" aria-hidden="true">&ldquo;&rdquo;</span>
+            <p>
+              We don&rsquo;t just invest in properties. We invest in people, restore
+              neighborhoods, and build communities.
             </p>
-            <a class="btn" href="#contact" data-interest="rent">Ask about available homes</a>
+            <cite>Our Philosophy</cite>
+          </blockquote>
+          <div class="promise-actions">
+            <a class="btn btn-light" href="#apply">Find your home</a>
+            <a class="btn btn-ghost" href="#contact" data-interest="partner">Partner with us</a>
           </div>
-          <ul class="feature-list">
-            <li>
-              <h3>Fully furnished</h3>
-              <p>Move in without the upfront cost of furnishing a household.</p>
-            </li>
-            <li>
-              <h3>Beautifully renovated</h3>
-              <p>Quality renovations, sustainable improvements, and thoughtful design.</p>
-            </li>
-            <li>
-              <h3>Professionally managed</h3>
-              <p>Well-maintained homes and a team that responds when you need us.</p>
-            </li>
-            <li>
-              <h3>Neighbors first</h3>
-              <p>We prioritize outreach to residents who already call the neighborhood home.</p>
-            </li>
-          </ul>
         </div>
       </section>
 
@@ -431,6 +544,7 @@
       <section class="section section-tint" id="apply">
         <div class="container">
           <div class="narrow center">
+            <p class="chapter">Your chapter starts here</p>
             <h2>How to Apply</h2>
             <p class="prose-large">
               Applying for one of our homes takes three simple steps. Applications and tenant
@@ -465,91 +579,6 @@
           </ol>
           <div class="apply-actions">
             <a class="btn btn-accent" href="#contact" data-interest="rent">Start your application</a>
-          </div>
-        </div>
-      </section>
-
-      <!-- Providers -->
-      <section class="section section-dark" id="providers">
-        <div class="container two-col align-center">
-          <ul class="feature-list feature-list-dark">
-            <li>
-              <h3>Move-in-ready homes</h3>
-              <p>Freshly renovated properties suited to shared, supportive living.</p>
-            </li>
-            <li>
-              <h3>Long-term leases</h3>
-              <p>Stable terms so you can focus on your residents, not on moving.</p>
-            </li>
-            <li>
-              <h3>Responsive landlord</h3>
-              <p>Maintenance requests handled promptly by a team that cares.</p>
-            </li>
-            <li>
-              <h3>Built around your needs</h3>
-              <p>Tell us your requirements and we&rsquo;ll look for the right fit.</p>
-            </li>
-          </ul>
-          <div>
-            <h2>A landlord who understands your mission</h2>
-            <p class="lead">
-              We lease homes to licensed group home operators and care providers who serve
-              their residents with dignity. Let us know what you&rsquo;re looking for.
-            </p>
-            <a class="btn btn-light" href="#contact" data-interest="lease">Ask about available homes</a>
-          </div>
-        </div>
-      </section>
-
-      <!-- Success story -->
-      <section class="section section-tint" id="story">
-        <div class="container">
-          <h2 class="center accent-heading">A Tenant&rsquo;s Story</h2>
-          <div class="story">
-            <div class="story-text prose">
-              <p>
-                Four years ago, we purchased and renovated a house in an underserved
-                community. During that time, we met N., who was working for his brother
-                next door. He approached us with a vision: he wanted to rent the house and
-                turn it into a group home.
-              </p>
-              <p>
-                At the time, N. had no established credit score or startup capital. What
-                he did have was a strong understanding of the community, valuable
-                connections, and the determination to build his business.
-              </p>
-              <p>
-                We believed in his potential and worked with him to get started. We furnished
-                the house, signed a letter of intent, and allowed him to pay weekly,
-                understanding that building a client base would take time.
-              </p>
-              <p>
-                Today, N. is meeting his full rental commitments, has been with us for
-                three years, and is preparing to expand his business.
-              </p>
-              <p>
-                Watching his progress has been incredibly rewarding. His story reminds us
-                that someone&rsquo;s starting point does not define their potential.
-                Sometimes, a little flexibility and the opportunity to get started can make a
-                lasting difference.
-              </p>
-            </div>
-            <aside class="story-aside">
-              <blockquote class="quote-card">
-                <span class="quote-marks" aria-hidden="true">&ldquo;&rdquo;</span>
-                <p>Someone&rsquo;s starting point does not define their potential.</p>
-                <footer>
-                  <cite>The Akadelices team</cite>
-                  <span>On N., our tenant for three years</span>
-                </footer>
-              </blockquote>
-              <ul class="story-facts">
-                <li><strong>3 years</strong><span>as our tenant</span></li>
-                <li><strong>Weekly</strong><span>payments to get started</span></li>
-                <li><strong>Furnished</strong><span>home, ready to open</span></li>
-                <li><strong>Growing</strong><span>and preparing to expand</span></li>
-              </ul>
-            </aside>
           </div>
         </div>
       </section>
@@ -677,15 +706,15 @@
         <nav class="footer-links" aria-label="Quick links">
           <h2>Quick Links</h2>
           <ul>
-            <li><a href="#about">About Us</a></li>
+            <li><a href="#story">Our Story</a></li>
+            <li><a href="#about">What We Believe</a></li>
             <li><a href="#how">Our Approach</a></li>
-            <li><a href="#commitment">Our Commitment</a></li>
-            <li><a href="#team">Our Team</a></li>
-            <li><a href="#work">Our Work</a></li>
-            <li><a href="#families">For Families</a></li>
-            <li><a href="#apply">How to Apply</a></li>
+            <li><a href="#work">Portfolio</a></li>
+            <li><a href="#families">Our Homes</a></li>
             <li><a href="#providers">For Providers</a></li>
-            <li><a href="#story">A Tenant&rsquo;s Story</a></li>
+            <li><a href="#team">Founders</a></li>
+            <li><a href="#commitment">Our Commitment</a></li>
+            <li><a href="#apply">How to Apply</a></li>
             <li><a href="#faq">FAQ</a></li>
           </ul>
         </nav>
