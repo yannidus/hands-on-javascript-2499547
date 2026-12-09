@@ -49,7 +49,7 @@ body::after {
   position: fixed;
   inset: var(--frame-inset);
   z-index: 60;
-  border: 1px solid rgba(201, 169, 110, 0.85);
+  border: 1px solid #c8c5a5;
   pointer-events: none;
 }
 
@@ -176,14 +176,14 @@ p {
 }
 
 .btn-accent {
-  background: var(--gold);
-  border-color: var(--gold);
-  color: var(--sage-deep);
+  background: var(--forest);
+  border-color: var(--forest);
+  color: #fbf6e1;
 }
 
 .btn-accent:hover {
-  background: #d6ba84;
-  border-color: #d6ba84;
+  background: var(--forest-hover);
+  border-color: var(--forest-hover);
 }
 
 .btn-ghost {
@@ -199,14 +199,14 @@ p {
 }
 
 .btn-light {
-  background: var(--gold);
-  border-color: var(--gold);
-  color: var(--sage-deep);
+  background: #fbf6e1;
+  border-color: #fbf6e1;
+  color: var(--forest);
 }
 
 .btn-light:hover {
-  background: #d6ba84;
-  border-color: #d6ba84;
+  background: #fffdf5;
+  border-color: #fffdf5;
 }
 
 .btn-small {
@@ -220,8 +220,8 @@ p {
 
 /* Top bar */
 .topbar {
-  background: var(--gold);
-  color: var(--ink);
+  background: var(--forest);
+  color: #fbf6e1;
   font-family: var(--font-head);
   font-size: 0.74rem;
   letter-spacing: 0.16em;
@@ -248,7 +248,7 @@ p {
 }
 
 .topbar-email {
-  color: var(--ink);
+  color: #fbf6e1;
   text-decoration: none;
   text-transform: none;
   letter-spacing: 0.06em;
@@ -257,6 +257,17 @@ p {
 
 .topbar-email:hover {
   text-decoration: underline;
+}
+
+.topbar .btn {
+  background: #fbf6e1;
+  border-color: #fbf6e1;
+  color: var(--forest);
+}
+
+.topbar .btn:hover {
+  background: #fffdf5;
+  border-color: #fffdf5;
 }
 
 /* Header */
@@ -494,14 +505,14 @@ p {
 
 /* Buttons on forest green */
 :is(.section-tint, .section-dark) .btn:not(.btn-ghost) {
-  background: var(--gold);
-  border-color: var(--gold);
+  background: #fbf6e1;
+  border-color: #fbf6e1;
   color: var(--forest);
 }
 
 :is(.section-tint, .section-dark) .btn:not(.btn-ghost):hover {
-  background: #d6ba84;
-  border-color: #d6ba84;
+  background: #fffdf5;
+  border-color: #fffdf5;
 }
 
 :is(.section-tint, .section-dark) .btn-ghost:hover {
@@ -1432,9 +1443,9 @@ p {
   place-items: center;
   width: 52px;
   height: 52px;
-  border: 1px solid var(--gold-dark);
+  border: 1px solid #c8c5a5;
   border-radius: 50%;
-  background: var(--gold);
+  background: var(--forest);
   box-shadow: 0 10px 24px rgba(18, 33, 28, 0.2);
   opacity: 0;
   visibility: hidden;
@@ -1452,7 +1463,7 @@ p {
   width: 26px;
   height: 26px;
   fill: none;
-  stroke: var(--sage-dark);
+  stroke: #fbf6e1;
   stroke-width: 1.8;
   stroke-linecap: round;
   stroke-linejoin: round;
