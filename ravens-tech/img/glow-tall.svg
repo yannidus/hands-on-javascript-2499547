@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1778" viewBox="0 0 1000 1778"><g transform="translate(-698.10 614.53) scale(0.6971)"><defs>
+<radialGradient id="m"><stop offset="0" stop-color="#E1F2FA" stop-opacity=".08"/><stop offset="0.348" stop-color="#E1F2FA" stop-opacity=".14"/><stop offset="0.435" stop-color="#E1F2FA" stop-opacity=".62"/><stop offset="0.487" stop-color="#98D5EE" stop-opacity=".4"/><stop offset="0.652" stop-color="#98D5EE" stop-opacity=".14"/><stop offset="1" stop-color="#98D5EE" stop-opacity="0"/></radialGradient>
+<radialGradient id="s"><stop offset="0" stop-color="#98D5EE" stop-opacity=".34"/><stop offset=".45" stop-color="#98D5EE" stop-opacity=".13"/><stop offset="1" stop-color="#98D5EE" stop-opacity="0"/></radialGradient>
+<linearGradient id="d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E1F2FA" stop-opacity=".35"/><stop offset=".55" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity=".95"/></linearGradient>
+<linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E1F2FA" stop-opacity=".6"/><stop offset="1" stop-color="#98D5EE" stop-opacity="0"/></linearGradient>
+<filter id="b" x="-60%" y="-20%" width="220%" height="140%"><feGaussianBlur stdDeviation="9"/></filter>
+<!-- Keeps the halo behind the arch and the raven -->
+<mask id="k" maskUnits="userSpaceOnUse" x="900" y="-250" width="1300" height="1300"><path fill="#fff" d="M900-250h1300v1300H900z"/><path d="m1541 394 495-75 76 81 10 700h-581zM1508 224l28-20 26-7 24 9 18 28 62 26 52 32 52 60-16 12-60-20-30 14-18 24-58 12 26-34-34-50-16-60z"/></mask>
+</defs>
+<g mask="url(#k)"><circle cx="1515" cy="355" r="554" fill="url(#m)"/></g>
+<ellipse cx="1824" cy="980" rx="230" ry="440" fill="url(#s)"/>
+<path fill="url(#d)" d="M1782 1226V712q2-80 84-96l6 602z"/>
+<path fill="url(#w)" filter="url(#b)" d="M1786 1262h82l26 178h-134z"/></g></svg>

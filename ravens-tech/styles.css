@@ -65,6 +65,24 @@ a{color:var(--mist)}
 .foot nav a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
 .legal{padding:20px var(--side);font-size:14px}
 
+/* Glow: light comes from the moon and the arch, in Pale Sky and Mist. Never on the logo. */
+.glow{animation:breathe 7s ease-in-out infinite alternate}
+@keyframes breathe{from{opacity:.65}to{opacity:1}}
+h1{text-shadow:0 0 44px #98D5EE66}
+.btn{box-shadow:0 0 0 1px #fff,0 0 22px #98D5EE99,0 0 64px #4FB3DA80;transition:box-shadow .3s}
+.btn:hover{box-shadow:0 0 0 1px #fff,0 0 30px #E1F2FAcc,0 0 90px #98D5EEa6}
+.index{background:radial-gradient(90% 130% at 72% 45%,var(--sky) 25%,var(--ocean) 100%)}
+.index ul,.index li{border:0}
+.index li,.index ul{background:linear-gradient(90deg,#98D5EE66,#fff 50%,#98D5EE66) 0 100%/100% 1px no-repeat}
+.index ul{background-position:0 0}
+.index li>*{transition:text-shadow .3s}
+.index a,.index a:hover{text-shadow:0 0 26px #E1F2FA99}
+.index a:hover{text-shadow:0 0 22px #fff}
+.contact{position:relative;background:radial-gradient(60% 90% at 50% 0,#1786B4b3,#1786B400)}
+.contact::before{content:"";position:absolute;inset:0 0 auto;height:1px;background:linear-gradient(90deg,#fff0,#E1F2FA 50%,#fff0);box-shadow:0 0 24px 2px #98D5EE66}
+.mail{text-shadow:0 0 30px #98D5EE80;transition:text-shadow .3s}
+.mail:hover{text-shadow:0 0 24px #E1F2FA}
+
 @media (max-width:799px),(orientation:portrait){
   .hero{height:clamp(860px,100svh,1100px)}
   .hero picture img{object-position:62% 30%}
@@ -82,4 +100,4 @@ a{color:var(--mist)}
   .foot::before{inset:auto 0 0;height:160px;-webkit-mask:linear-gradient(#0000,#000 40%);mask:linear-gradient(#0000,#000 40%)}
   .foot nav{gap:4px 32px}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.glow{animation:none}}
