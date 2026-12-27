@@ -11,4 +11,4 @@ npx serve ravens-tech   # preview locally
 - **Contact email:** `info@ravensnexus.com`, taken from `bean-box/src/config.js`. It appears in the contact section.
 - **Before launch:** set `og:image` in `index.html` to its full `https://` address so link previews show the picture.
 - **Brand:** the logo, pattern and hero pictures were extracted from the December 2026 brand guide.
-- **Glow:** `img/glow-wide.svg` and `img/glow-tall.svg` sit over the hero pictures and line up with them. If you change a hero picture, change or remove its glow.
+- **Glow and gold ring:** `img/glow-*.svg` and `img/ring-*.svg` sit over the hero pictures and line up with them. If you change a hero picture, change or remove both.
