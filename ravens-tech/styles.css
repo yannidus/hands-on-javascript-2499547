@@ -1,0 +1,109 @@
+/* Ravens Tech. Colours, type sizes and logo rules follow the December 2026 brand guide.
+   White on Sky Blue is for text of 24px and up only; small text sits on Ocean. */
+@font-face{font-family:Marcellus;src:url(fonts/marcellus.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Montserrat;src:url(fonts/montserrat.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{
+  color-scheme:dark;
+  --ocean:#0F5E83;--sky:#1786B4;--deep:#0A3C55;--midnight:#04202E;
+  --bright:#4FB3DA;--pale:#98D5EE;--mist:#E1F2FA;--forest:#12211C;
+  --gut:max(5.6vw,20px);
+  --side:max(var(--gut),calc((100vw - 1240px)/2));
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--ocean);color:#fff;font:400 clamp(16px,1.25vw,18px)/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,dt,.lead,.status,.index b{font-family:Marcellus,Georgia,serif;font-weight:400}
+h1,h2,p,ul,dl,dd{margin:0;padding:0}
+h1{font-size:clamp(44px,6.7vw,96px);line-height:1.08}
+h2{font-size:clamp(28px,3.4vw,44px);line-height:1.15;text-wrap:balance}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--mist)}
+:focus-visible{outline:3px solid #fff;outline-offset:4px;border-radius:2px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:-999px;z-index:9;background:#fff;color:var(--ocean);padding:12px 18px}
+.skip:focus{left:12px;top:12px}
+
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:0 24px;border-radius:4px;background:#fff;color:var(--ocean);font-weight:600;font-size:16px;text-decoration:none}
+.btn svg{width:18px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.btn:hover{background:var(--mist)}
+.btn:active{background:var(--deep);color:#fff}
+.link{display:inline-block;padding:10px 0 4px;font-weight:600;font-size:16px;text-decoration:none;border-bottom:1px solid}
+.link:hover{color:#fff;border-width:2px;margin-bottom:-1px}
+
+/* Hero: the wide picture keeps its 16:9 shape so the headline stays on open sky */
+.hero{position:relative;display:flex;flex-direction:column;height:clamp(500px,56.25vw,max(100svh,640px));overflow:hidden}
+.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 50%}
+/* Ocean behind the menu, as in the guide, so small text stays readable */
+.hero::before{content:"";position:absolute;z-index:1;inset:0 0 auto;height:170px;background:linear-gradient(var(--ocean) 35%,#0F5E8300)}
+.bar,.pitch{z-index:2}
+.bar{position:relative;display:flex;justify-content:space-between;align-items:center;gap:24px;padding:clamp(20px,2.8vw,40px) var(--side)}
+.logo img{width:clamp(160px,15vw,208px)}
+.bar nav{display:flex;gap:clamp(20px,2.6vw,38px)}
+.bar nav a{color:#fff;font-size:16px;text-decoration:none;padding:10px 0;border-bottom:1px solid transparent}
+.bar nav a:hover{border-color:#fff}
+.pitch{position:relative;flex:1;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:clamp(18px,2vw,28px);padding:0 var(--side) clamp(32px,5vw,80px)}
+.pitch p{max-width:23em}
+
+.index{background:var(--sky);padding:clamp(48px,6vw,88px) var(--side);display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:32px clamp(32px,6vw,96px)}
+.index ul{list-style:none;border-top:1px solid #ffffff80}
+.index li{border-bottom:1px solid #ffffff80}
+.index a{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 12px;padding:16px 0;color:#fff;text-decoration:none;font-size:24px;line-height:1.4}
+.index b{font-size:clamp(28px,2.8vw,36px)}
+.index a:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
+
+/* The Bean Box keeps its own logo and Forest green */
+.bean{background:var(--forest);padding:clamp(56px,6vw,96px) var(--side);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,96px);align-items:center}
+.bean div{display:grid;gap:22px;justify-items:start}
+.bean h2 img{width:clamp(200px,22vw,300px)}
+.bean .btn{color:var(--forest);margin-top:8px}
+.bean .btn:active{color:#fff;background:#557769}
+.lead{font-size:clamp(24px,2.4vw,32px);line-height:1.3;text-wrap:balance}
+.kiosk{width:100%;max-width:540px;justify-self:center}
+
+.ways{background:var(--mist);color:var(--midnight);padding:clamp(48px,6vw,88px) var(--side)}
+.ways dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px clamp(24px,3vw,48px);margin-top:clamp(28px,3vw,44px)}
+.ways dt{font-size:26px;line-height:1.3;margin-bottom:6px}
+
+.soon{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.art{display:block;width:100%;aspect-ratio:600/440}
+.soon section>div{padding:clamp(28px,3.4vw,52px) var(--gut) clamp(48px,5vw,76px)}
+.soon section:first-child>div{padding-left:var(--side)}
+.soon section+section{border-left:1px solid #ffffff66}
+.soon h2{font-size:clamp(36px,4.4vw,60px);text-transform:uppercase;letter-spacing:.04em;line-height:1.1}
+.status{font-size:clamp(24px,2.2vw,30px);line-height:1.3;color:var(--mist);margin:4px 0 16px}
+.soon .link{margin-top:14px}
+
+.contact{border-top:1px solid #ffffff66;padding:clamp(56px,7vw,110px) var(--side);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px clamp(32px,6vw,96px)}
+.mail{display:inline-block;margin-top:14px;font:400 clamp(26px,3vw,40px)/1.3 Marcellus,Georgia,serif;color:#fff;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:8px}
+.mail:hover{text-decoration-thickness:2px}
+
+/* Pattern fades out before it reaches the logo and links */
+.foot{position:relative;background:var(--sky);padding:clamp(48px,5vw,80px) var(--side);display:grid;gap:36px;justify-items:start}
+.foot::before{content:"";position:absolute;inset:0 0 0 58%;background:url(img/pattern-sky.svg);-webkit-mask:linear-gradient(90deg,#0000,#000 40%);mask:linear-gradient(90deg,#0000,#000 40%)}
+.foot>img{position:relative;width:208px}
+.foot nav{position:relative;display:grid;grid-template-columns:auto auto;gap:4px 48px}
+.foot nav a{color:#fff;font:400 24px/1.3 Marcellus,Georgia,serif;text-decoration:none;padding:7px 0}
+.foot nav a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
+.legal{padding:20px var(--side);font-size:14px}
+
+@media (max-width:799px),(orientation:portrait){
+  .hero{height:clamp(640px,100svh,1100px)}
+  .hero picture img{object-position:62% 30%}
+  .hero::before{height:48%;background:linear-gradient(var(--ocean) 45%,#0F5E8300)}
+  .pitch{justify-content:flex-start;gap:14px;padding-top:4px}
+  .pitch .btn{margin-top:auto}
+}
+@media (max-width:799px){
+  .index,.bean,.contact{grid-template-columns:minmax(0,1fr)}
+  .ways dl{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:599px){
+  .bar nav a:not(:last-child){display:none}
+  .soon,.ways dl{grid-template-columns:minmax(0,1fr)}
+  .ways dl{gap:20px}
+  .soon section+section{border-left:0;border-top:1px solid #ffffff66}
+  .foot{padding-bottom:190px}
+  .foot::before{inset:auto 0 0;height:160px;-webkit-mask:linear-gradient(#0000,#000 40%);mask:linear-gradient(#0000,#000 40%)}
+  .foot nav{gap:4px 32px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
